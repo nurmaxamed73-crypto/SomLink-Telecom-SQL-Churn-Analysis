@@ -1,0 +1,1001 @@
+"Customer_ID","Customer_Name","Gender","Age","Region","City","Plan_Name","Subscription_Type","Monthly_Charges","Contract_Type","Subscription_ID","Start_Date","End_Date","Churn_Status","Total_Tickets","Avg_Satisfaction","Total_Paid_USD","Late_Or_Failed_Count"
+1,Fatima Ismail,Female,29,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,1,2026-06-11,,Active,0,,180.00,0
+2,Mohamed Gelle,Female,18,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,2,2026-03-11,,Active,0,,135.00,0
+3,Halima Ismail,Male,61,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,3,2025-10-20,,Active,0,,180.00,0
+4,Amina Ismail,Female,47,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,4,2026-05-27,,Active,1,5.00,180.00,0
+5,Abdi Ibrahim,Female,50,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,5,2025-12-20,,Active,0,,75.00,0
+6,Amina Osman,Male,21,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,6,2025-10-19,2026-08-16,Churned,0,,90.00,1
+7,Mohamed Yusuf,Male,24,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,7,2026-06-13,,Active,1,4.00,180.00,0
+8,Ali Barre,Female,46,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,8,2024-12-09,,Active,0,,30.00,0
+9,Abdi Ibrahim,Female,34,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,9,2024-12-20,2025-02-02,Churned,0,,0.00,3
+10,Amina Gelle,Male,24,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,10,2025-09-16,2026-03-22,Churned,0,,20.00,1
+11,Ali Barre,Male,51,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,11,2026-01-16,,Active,0,,70.00,1
+12,Hassan Dualeh,Male,21,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,12,2025-10-09,,Active,0,,30.00,0
+13,Abdi Gelle,Male,52,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,13,2025-03-28,,Active,0,,75.00,0
+14,Ali Osman,Female,37,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,14,2025-03-31,,Active,0,,50.00,1
+15,Khadija Yusuf,Female,23,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,15,2026-04-30,,Active,1,3.00,75.00,0
+16,Sahra Farah,Female,63,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,16,2025-10-05,2026-03-28,Churned,1,2.00,25.00,2
+17,Amina Nur,Male,44,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,17,2026-04-23,,Active,1,3.00,180.00,0
+18,Mohamed Gelle,Female,58,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,18,2026-06-27,,Active,1,5.00,135.00,0
+19,Halima Ismail,Female,44,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,19,2024-12-14,,Active,0,,105.00,0
+20,Sahra Ismail,Female,27,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,20,2026-10-11,2027-07-19,Churned,1,1.00,70.00,1
+21,Ahmed Dualeh,Female,66,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,21,2025-05-26,2026-02-02,Churned,1,3.00,70.00,1
+22,Ahmed Osman,Female,28,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,22,2025-01-02,,Active,1,4.00,135.00,0
+23,Hassan Warsame,Female,55,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,23,2026-01-26,2026-04-23,Churned,1,3.00,90.00,1
+24,Halima Osman,Female,29,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,24,2024-12-03,,Active,1,5.00,105.00,0
+25,Ali Ibrahim,Female,27,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,25,2026-03-01,,Active,0,,30.00,0
+26,Mohamed Farah,Female,25,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,26,2025-07-10,,Active,1,,45.00,2
+27,Mohamed Osman,Female,67,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,27,2025-03-05,,Active,0,,105.00,0
+28,Mohamed Ismail,Male,33,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,28,2026-04-14,,Active,0,,180.00,0
+29,Abdi Ibrahim,Female,21,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,29,2025-07-17,,Active,1,5.00,135.00,0
+30,Ali Warsame,Male,36,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,30,2026-05-20,,Active,1,5.00,180.00,0
+31,Amina Gelle,Male,23,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,31,2026-01-11,,Active,1,4.00,70.00,1
+32,Ahmed Dualeh,Male,42,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,32,2025-03-07,,Active,1,5.00,75.00,0
+33,Amina Farah,Male,66,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,33,2025-08-30,2026-05-08,Churned,0,,105.00,0
+34,Khadija Warsame,Female,61,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,34,2025-03-10,2025-05-11,Churned,1,,10.00,2
+35,Fatima Nur,Female,42,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,35,2025-04-01,2025-08-08,Churned,1,2.00,0.00,3
+36,Amina Farah,Female,62,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,36,2024-12-10,,Active,0,,135.00,0
+37,Hassan Nur,Female,23,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,37,2026-03-18,,Active,1,3.00,135.00,0
+38,Amina Yusuf,Female,39,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,38,2026-04-01,,Active,1,4.00,75.00,0
+39,Abdi Barre,Male,26,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,39,2025-02-11,2025-06-21,Churned,0,,35.00,2
+40,Ahmed Farah,Female,52,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,40,2026-04-13,2026-11-30,Churned,1,2.00,20.00,1
+41,Ahmed Osman,Female,64,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,41,2026-01-21,,Active,0,,180.00,0
+42,Ahmed Osman,Male,62,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,42,2026-08-09,2026-12-25,Churned,1,2.00,90.00,1
+43,Mohamed Nur,Male,50,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,43,2025-08-09,2026-05-03,Churned,0,,50.00,1
+44,Halima Barre,Female,32,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,44,2026-08-16,,Active,1,4.00,105.00,0
+45,Hassan Warsame,Female,69,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,45,2026-03-25,2027-01-10,Churned,0,,105.00,0
+46,Sahra Gelle,Female,34,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,46,2026-10-23,,Active,0,,75.00,0
+47,Ahmed Osman,Female,62,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,47,2026-01-22,,Active,0,,180.00,0
+48,Sahra Ismail,Female,67,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,48,2025-09-23,,Active,0,,75.00,0
+49,Ali Gelle,Female,62,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,49,2026-03-18,,Active,0,,180.00,0
+50,Fatima Barre,Male,63,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,50,2026-10-24,,Active,1,4.00,30.00,0
+51,Abdi Yusuf,Male,33,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,51,2026-04-15,,Active,0,,135.00,0
+52,Ahmed Ibrahim,Male,43,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,52,2026-03-04,,Active,0,,30.00,0
+53,Abdi Ismail,Male,69,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,53,2024-12-05,,Active,1,4.00,70.00,1
+54,Sahra Gelle,Female,23,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,54,2025-05-04,,Active,1,,20.00,1
+55,Abdi Yusuf,Female,58,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,55,2025-02-25,,Active,0,,135.00,0
+56,Khadija Warsame,Male,53,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,56,2025-07-23,2026-06-15,Churned,1,,10.00,2
+57,Amina Warsame,Female,65,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,57,2025-05-13,,Active,0,,30.00,0
+58,Sahra Yusuf,Male,28,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,58,2025-09-09,2026-01-17,Churned,1,1.00,25.00,2
+59,Halima Farah,Female,52,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,59,2025-12-27,,Active,1,5.00,180.00,0
+60,Fatima Ibrahim,Male,39,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,60,2026-10-22,,Active,1,5.00,35.00,2
+61,Ali Barre,Female,55,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,61,2026-04-08,,Active,0,,30.00,0
+62,Ahmed Barre,Female,63,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,62,2025-11-10,,Active,0,,50.00,1
+63,Sahra Osman,Female,56,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,63,2024-12-04,,Active,1,3.00,105.00,0
+64,Abdi Barre,Male,28,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,64,2026-02-22,,Active,0,,180.00,0
+65,Hassan Barre,Female,58,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,65,2025-02-18,,Active,0,,30.00,0
+66,Halima Osman,Female,37,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,66,2025-09-02,,Active,0,,180.00,0
+67,Ahmed Gelle,Male,51,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,67,2025-09-27,,Active,1,5.00,135.00,0
+68,Khadija Dualeh,Male,45,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,68,2026-02-06,,Active,1,5.00,135.00,0
+69,Ali Osman,Male,30,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,69,2026-07-27,,Active,0,,70.00,1
+70,Sahra Nur,Male,25,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,70,2026-06-11,,Active,1,3.00,105.00,0
+71,Ahmed Yusuf,Male,31,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,71,2025-08-06,,Active,1,4.00,180.00,0
+72,Sahra Osman,Female,38,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,72,2026-01-06,,Active,1,5.00,105.00,0
+73,Ali Dualeh,Male,22,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,73,2026-03-20,2026-11-14,Churned,0,,20.00,1
+74,Khadija Ismail,Male,55,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,74,2026-04-06,,Active,0,,75.00,0
+75,Fatima Ismail,Female,67,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,75,2025-05-20,,Active,0,,105.00,0
+76,Ahmed Gelle,Male,20,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,76,2025-06-20,,Active,0,,135.00,0
+77,Mohamed Nur,Female,52,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,77,2025-06-08,,Active,0,,105.00,0
+78,Amina Farah,Male,63,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,78,2025-12-17,,Active,0,,75.00,0
+79,Mohamed Warsame,Male,42,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,79,2026-08-31,,Active,0,,75.00,0
+80,Sahra Yusuf,Male,59,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,80,2025-09-16,,Active,1,3.00,135.00,0
+81,Hassan Osman,Male,55,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,81,2026-02-14,,Active,1,4.00,50.00,1
+82,Khadija Ibrahim,Female,36,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,82,2025-05-10,,Active,1,4.00,30.00,0
+83,Hassan Barre,Male,41,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,83,2026-03-20,,Active,1,4.00,75.00,0
+84,Khadija Nur,Female,54,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,84,2026-06-11,,Active,0,,35.00,2
+85,Hassan Ismail,Male,24,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,85,2024-12-08,,Active,0,,30.00,0
+86,Khadija Osman,Male,48,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,86,2024-12-11,,Active,0,,135.00,0
+87,Ali Osman,Male,23,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,87,2025-04-16,2025-10-09,Churned,1,2.00,10.00,2
+88,Mohamed Nur,Female,45,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,88,2025-12-22,,Active,1,4.00,135.00,0
+89,Ahmed Ismail,Male,26,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,89,2026-04-22,,Active,0,,90.00,1
+90,Ahmed Dualeh,Male,40,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,90,2026-06-05,,Active,0,,180.00,0
+91,Fatima Nur,Male,59,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,91,2025-10-04,,Active,1,3.00,70.00,1
+92,Fatima Farah,Female,47,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,92,2025-05-21,2025-09-30,Churned,0,,120.00,1
+93,Khadija Farah,Female,33,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,93,2026-03-20,,Active,1,5.00,30.00,0
+94,Khadija Dualeh,Male,40,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,94,2026-03-15,,Active,1,4.00,75.00,0
+95,Khadija Osman,Male,60,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,95,2026-02-21,,Active,0,,180.00,0
+96,Halima Ibrahim,Male,44,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,96,2025-01-30,,Active,0,,50.00,1
+97,Sahra Dualeh,Female,20,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,97,2026-07-30,,Active,0,,180.00,0
+98,Halima Ibrahim,Female,57,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,98,2026-03-17,,Active,0,,105.00,0
+99,Halima Gelle,Male,20,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,99,2026-10-16,,Active,0,,135.00,0
+100,Halima Osman,Male,46,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,100,2025-11-29,,Active,0,,180.00,0
+101,Mohamed Gelle,Female,59,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,101,2025-01-04,2025-04-19,Churned,1,3.00,35.00,2
+102,Sahra Farah,Male,20,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,102,2025-05-19,,Active,1,,105.00,0
+103,Ahmed Dualeh,Male,61,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,103,2025-03-10,,Active,1,4.00,105.00,0
+104,Hassan Warsame,Female,30,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,104,2025-11-19,2026-02-24,Churned,1,1.00,90.00,1
+105,Hassan Barre,Female,32,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,105,2025-07-11,,Active,0,,75.00,0
+106,Fatima Dualeh,Female,26,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,106,2025-11-03,,Active,1,5.00,70.00,1
+107,Fatima Warsame,Male,19,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,107,2025-06-16,,Active,0,,135.00,0
+108,Abdi Farah,Female,27,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,108,2024-12-16,,Active,0,,75.00,0
+109,Sahra Yusuf,Male,24,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,109,2026-08-03,,Active,0,,75.00,0
+110,Ali Dualeh,Male,50,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,110,2025-07-29,,Active,1,,20.00,1
+111,Khadija Barre,Male,33,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,111,2026-03-10,,Active,0,,75.00,0
+112,Hassan Yusuf,Female,38,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,112,2025-11-17,2026-04-06,Churned,0,,120.00,1
+113,Ahmed Gelle,Female,64,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,113,2025-12-22,,Active,1,4.00,70.00,1
+114,Amina Dualeh,Female,44,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,114,2026-09-27,,Active,0,,180.00,0
+115,Amina Osman,Female,35,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,115,2025-01-31,,Active,1,5.00,105.00,0
+116,Ahmed Gelle,Male,41,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,116,2025-02-05,,Active,0,,105.00,0
+117,Ali Dualeh,Female,29,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,117,2024-12-06,,Active,0,,75.00,0
+118,Khadija Barre,Female,41,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,118,2025-06-12,,Active,0,,120.00,1
+119,Halima Osman,Female,52,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,119,2025-03-25,2025-06-15,Churned,1,1.00,60.00,2
+120,Khadija Barre,Female,48,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,120,2026-01-27,,Active,1,5.00,105.00,0
+121,Khadija Yusuf,Male,25,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,121,2026-10-21,2027-07-06,Churned,1,2.00,70.00,1
+122,Ali Dualeh,Male,46,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,122,2025-06-08,2025-09-30,Churned,1,,10.00,2
+123,Amina Ibrahim,Female,61,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,123,2025-05-31,,Active,0,,30.00,0
+124,Ali Barre,Male,31,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,124,2025-10-30,,Active,0,,20.00,1
+125,Amina Osman,Male,53,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,125,2026-04-16,2026-06-24,Churned,0,,10.00,2
+126,Mohamed Ismail,Female,47,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,126,2025-07-06,,Active,0,,180.00,0
+127,Ahmed Yusuf,Male,44,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,127,2025-09-30,,Active,0,,105.00,0
+128,Fatima Nur,Female,34,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,128,2025-09-28,,Active,0,,105.00,0
+129,Ahmed Gelle,Male,48,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,129,2025-06-15,,Active,0,,120.00,1
+130,Ahmed Ismail,Female,65,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,130,2025-10-10,,Active,1,3.00,180.00,0
+131,Amina Ibrahim,Female,41,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,131,2026-10-13,,Active,1,4.00,180.00,0
+132,Ali Barre,Male,43,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,132,2025-10-08,,Active,1,5.00,75.00,0
+133,Amina Barre,Female,22,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,133,2026-03-16,,Active,1,5.00,180.00,0
+134,Ahmed Barre,Female,57,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,134,2026-05-16,,Active,1,4.00,75.00,0
+135,Hassan Gelle,Male,47,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,135,2025-08-19,,Active,0,,135.00,0
+136,Hassan Warsame,Female,28,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,136,2025-05-15,2026-02-13,Churned,1,,105.00,0
+137,Ali Ismail,Female,60,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,137,2025-02-16,2025-10-09,Churned,1,2.00,70.00,1
+138,Mohamed Osman,Female,46,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,138,2026-10-13,,Active,0,,135.00,0
+139,Hassan Nur,Male,24,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,139,2025-11-03,,Active,0,,135.00,0
+140,Hassan Ibrahim,Male,58,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,140,2025-09-05,,Active,0,,30.00,0
+141,Fatima Gelle,Female,67,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,141,2025-04-19,,Active,0,,180.00,0
+142,Abdi Gelle,Female,58,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,142,2025-04-09,,Active,0,,50.00,1
+143,Halima Nur,Female,56,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,143,2026-04-11,,Active,1,5.00,75.00,0
+144,Ahmed Yusuf,Female,39,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,144,2026-06-12,,Active,1,5.00,135.00,0
+145,Abdi Dualeh,Female,19,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,145,2026-05-11,2027-03-27,Churned,1,2.00,35.00,2
+146,Amina Gelle,Male,65,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,146,2025-02-02,,Active,0,,180.00,0
+147,Abdi Nur,Male,33,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,147,2026-09-26,,Active,0,,105.00,0
+148,Hassan Yusuf,Female,59,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,148,2025-04-17,,Active,0,,120.00,1
+149,Mohamed Ismail,Female,54,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,149,2025-04-08,2025-12-30,Churned,1,,20.00,1
+150,Khadija Ibrahim,Male,42,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,150,2026-04-16,,Active,1,,180.00,0
+151,Abdi Barre,Male,53,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,151,2026-09-29,,Active,0,,135.00,0
+152,Khadija Dualeh,Male,59,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,152,2026-03-01,2026-04-13,Churned,0,,90.00,1
+153,Mohamed Ibrahim,Male,60,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,153,2026-05-28,,Active,1,5.00,50.00,1
+154,Mohamed Nur,Male,27,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,154,2026-08-05,,Active,0,,75.00,0
+155,Mohamed Nur,Male,30,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,155,2026-02-04,,Active,0,,135.00,0
+156,Ali Osman,Female,44,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,156,2026-06-25,,Active,1,,75.00,0
+157,Fatima Nur,Male,64,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,157,2026-09-24,2027-07-07,Churned,1,,10.00,2
+158,Sahra Ibrahim,Male,19,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,158,2026-02-18,,Active,0,,180.00,0
+159,Sahra Barre,Male,25,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,159,2025-12-07,2026-02-19,Churned,0,,10.00,2
+160,Mohamed Osman,Female,60,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,160,2025-08-02,2025-10-20,Churned,1,2.00,10.00,2
+161,Fatima Warsame,Male,66,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,161,2026-07-24,,Active,1,5.00,50.00,1
+162,Sahra Nur,Male,25,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,162,2025-03-07,2025-07-30,Churned,1,,30.00,0
+163,Ahmed Ismail,Male,38,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,163,2026-08-13,2027-01-18,Churned,1,3.00,20.00,1
+164,Sahra Dualeh,Female,41,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,164,2026-01-11,2026-12-05,Churned,1,,20.00,1
+165,Sahra Barre,Male,38,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,165,2024-12-29,,Active,0,,105.00,0
+166,Mohamed Yusuf,Male,54,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,166,2025-12-17,,Active,0,,180.00,0
+167,Khadija Ismail,Male,48,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,167,2026-10-14,,Active,1,3.00,70.00,1
+168,Ahmed Ibrahim,Male,58,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,168,2026-01-20,,Active,1,5.00,30.00,0
+169,Ali Barre,Male,61,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,169,2025-11-16,,Active,1,3.00,105.00,0
+170,Mohamed Nur,Male,33,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,170,2025-03-28,2025-11-17,Churned,1,2.00,25.00,2
+171,Amina Osman,Male,41,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,171,2026-03-18,,Active,1,5.00,50.00,1
+172,Sahra Dualeh,Female,39,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,172,2025-06-19,2025-11-21,Churned,1,3.00,90.00,1
+173,Amina Farah,Male,58,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,173,2025-08-11,,Active,0,,180.00,0
+174,Halima Gelle,Female,60,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,174,2025-06-29,,Active,1,5.00,75.00,0
+175,Ali Yusuf,Male,20,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,175,2025-09-23,,Active,0,,135.00,0
+176,Fatima Ibrahim,Male,63,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,176,2025-07-25,,Active,1,5.00,50.00,1
+177,Ahmed Ismail,Male,35,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,177,2026-01-22,,Active,0,,135.00,0
+178,Sahra Warsame,Male,20,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,178,2025-06-13,2025-07-29,Churned,1,3.00,90.00,1
+179,Hassan Nur,Male,63,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,179,2026-08-18,,Active,0,,180.00,0
+180,Hassan Nur,Male,24,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,180,2025-11-01,,Active,1,4.00,180.00,0
+181,Hassan Ibrahim,Male,54,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,181,2024-12-28,,Active,0,,105.00,0
+182,Mohamed Ismail,Female,52,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,182,2025-09-26,,Active,1,4.00,70.00,1
+183,Ali Osman,Female,25,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,183,2026-05-15,,Active,1,5.00,105.00,0
+184,Amina Yusuf,Female,54,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,184,2025-12-06,,Active,1,3.00,180.00,0
+185,Mohamed Ibrahim,Male,46,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,185,2025-05-08,,Active,0,,180.00,0
+186,Hassan Warsame,Female,51,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,186,2025-12-09,2026-01-14,Churned,1,3.00,25.00,2
+187,Amina Osman,Male,65,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,187,2025-01-27,,Active,0,,75.00,0
+188,Sahra Osman,Female,66,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,188,2026-04-28,,Active,0,,180.00,0
+189,Halima Barre,Female,26,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,189,2025-04-09,,Active,1,5.00,180.00,0
+190,Khadija Nur,Female,66,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,190,2026-08-20,,Active,0,,75.00,0
+191,Hassan Dualeh,Male,50,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,191,2025-08-01,2026-06-07,Churned,1,1.00,45.00,2
+192,Ali Gelle,Male,67,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,192,2025-11-30,,Active,1,5.00,135.00,0
+193,Abdi Nur,Female,60,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,193,2026-05-09,,Active,1,4.00,180.00,0
+194,Abdi Ibrahim,Male,68,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,194,2025-12-14,,Active,1,4.00,135.00,0
+195,Sahra Warsame,Male,54,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,195,2025-11-27,,Active,0,,180.00,0
+196,Sahra Farah,Female,64,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,196,2026-09-11,,Active,1,5.00,135.00,0
+197,Ahmed Ibrahim,Male,57,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,197,2026-10-08,,Active,0,,120.00,1
+198,Hassan Ismail,Male,27,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,198,2024-12-06,,Active,1,5.00,105.00,0
+199,Sahra Yusuf,Male,38,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,199,2025-10-06,,Active,1,4.00,20.00,1
+200,Khadija Ibrahim,Female,57,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,200,2025-07-10,,Active,1,3.00,135.00,0
+201,Mohamed Ibrahim,Male,33,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,201,2024-12-15,2025-07-16,Churned,1,1.00,10.00,2
+202,Khadija Dualeh,Female,32,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,202,2025-12-11,,Active,0,,180.00,0
+203,Fatima Farah,Female,20,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,203,2026-10-26,,Active,1,5.00,105.00,0
+204,Abdi Nur,Female,32,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,204,2024-12-15,2025-03-30,Churned,1,2.00,20.00,1
+205,Ali Ibrahim,Male,32,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,205,2025-10-17,,Active,1,5.00,180.00,0
+206,Sahra Ibrahim,Male,51,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,206,2025-11-19,,Active,1,,30.00,0
+207,Mohamed Ibrahim,Female,60,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,207,2025-10-12,2026-03-20,Churned,1,3.00,90.00,1
+208,Fatima Ibrahim,Female,42,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,208,2024-12-05,,Active,0,,135.00,0
+209,Sahra Warsame,Female,18,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,209,2025-01-04,,Active,1,3.00,75.00,0
+210,Ali Gelle,Female,34,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,210,2026-07-27,,Active,0,,135.00,0
+211,Mohamed Dualeh,Female,34,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,211,2026-09-07,,Active,1,5.00,180.00,0
+212,Abdi Gelle,Female,29,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,212,2026-05-09,,Active,0,,105.00,0
+213,Abdi Yusuf,Female,66,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,213,2026-09-10,2027-02-07,Churned,1,1.00,30.00,0
+214,Mohamed Barre,Male,32,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,214,2026-07-16,,Active,1,5.00,120.00,1
+215,Ahmed Ismail,Female,20,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,215,2026-04-17,2026-12-15,Churned,1,3.00,30.00,0
+216,Khadija Ibrahim,Female,62,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,216,2024-12-13,,Active,1,4.00,180.00,0
+217,Fatima Gelle,Female,35,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,217,2026-07-31,2026-12-10,Churned,1,2.00,20.00,1
+218,Sahra Farah,Female,69,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,218,2025-07-17,,Active,0,,105.00,0
+219,Mohamed Dualeh,Female,33,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,219,2025-08-24,,Active,0,,135.00,0
+220,Sahra Osman,Male,24,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,220,2025-06-18,,Active,1,,135.00,0
+221,Abdi Yusuf,Male,65,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,221,2026-10-05,2027-04-25,Churned,1,2.00,30.00,0
+222,Fatima Yusuf,Male,57,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,222,2026-04-05,,Active,1,5.00,30.00,0
+223,Ali Warsame,Male,46,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,223,2026-02-26,2026-12-09,Churned,1,2.00,50.00,1
+224,Ali Dualeh,Female,60,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,224,2026-10-04,,Active,0,,30.00,0
+225,Mohamed Farah,Male,28,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,225,2025-09-19,2026-04-01,Churned,1,2.00,10.00,2
+226,Halima Warsame,Female,65,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,226,2025-06-13,,Active,0,,135.00,0
+227,Ali Yusuf,Male,48,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,227,2025-11-21,2026-02-10,Churned,1,2.00,30.00,0
+228,Ali Osman,Female,45,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,228,2025-02-27,,Active,1,4.00,20.00,1
+229,Ali Ibrahim,Male,57,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,229,2026-06-28,,Active,1,5.00,30.00,0
+230,Khadija Yusuf,Female,25,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,230,2025-10-08,,Active,0,,90.00,1
+231,Halima Warsame,Female,68,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,231,2025-01-14,,Active,1,3.00,135.00,0
+232,Halima Dualeh,Female,47,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,232,2025-04-07,2025-07-09,Churned,1,1.00,20.00,1
+233,Ali Ibrahim,Male,41,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,233,2026-08-14,,Active,1,5.00,105.00,0
+234,Ahmed Ismail,Male,37,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,234,2025-04-28,,Active,0,,90.00,1
+235,Ahmed Gelle,Male,27,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,235,2024-12-21,,Active,1,4.00,105.00,0
+236,Abdi Ismail,Female,61,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,236,2026-02-25,,Active,1,5.00,180.00,0
+237,Fatima Warsame,Male,55,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,237,2026-10-15,,Active,1,3.00,75.00,0
+238,Fatima Osman,Female,44,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,238,2026-04-26,,Active,1,5.00,135.00,0
+239,Mohamed Nur,Male,53,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,239,2025-02-01,,Active,0,,180.00,0
+240,Ahmed Warsame,Male,23,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,240,2025-02-18,,Active,1,3.00,105.00,0
+241,Ahmed Barre,Male,46,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,241,2025-07-24,,Active,1,3.00,25.00,2
+242,Hassan Warsame,Female,56,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,242,2025-08-06,2026-02-16,Churned,1,3.00,90.00,1
+243,Ahmed Warsame,Female,43,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,243,2026-04-14,2026-06-16,Churned,1,1.00,35.00,2
+244,Amina Barre,Female,34,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,244,2025-08-07,,Active,1,5.00,135.00,0
+245,Khadija Barre,Female,35,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,245,2025-07-25,,Active,0,,105.00,0
+246,Mohamed Dualeh,Female,36,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,246,2025-04-13,2026-02-10,Churned,1,,30.00,0
+247,Mohamed Ismail,Female,19,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,247,2026-01-05,,Active,1,,135.00,0
+248,Halima Ismail,Male,55,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,248,2025-03-16,2025-06-20,Churned,1,,0.00,3
+249,Mohamed Osman,Female,38,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,249,2026-04-05,,Active,0,,120.00,1
+250,Sahra Dualeh,Female,55,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,250,2026-09-14,,Active,0,,135.00,0
+251,Ahmed Warsame,Male,55,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,251,2025-08-31,,Active,0,,135.00,0
+252,Hassan Ibrahim,Female,40,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,252,2024-12-10,,Active,0,,75.00,0
+253,Hassan Ismail,Female,63,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,253,2026-05-05,,Active,1,5.00,180.00,0
+254,Ali Dualeh,Female,18,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,254,2026-10-24,,Active,0,,105.00,0
+255,Abdi Farah,Female,26,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,255,2025-02-04,,Active,0,,105.00,0
+256,Sahra Ismail,Female,23,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,256,2026-07-30,,Active,1,,30.00,0
+257,Ahmed Dualeh,Male,21,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,257,2026-01-28,,Active,1,5.00,30.00,0
+258,Abdi Warsame,Female,59,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,258,2026-03-24,,Active,1,3.00,135.00,0
+259,Fatima Warsame,Male,25,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,259,2025-12-12,,Active,1,4.00,30.00,0
+260,Halima Gelle,Male,38,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,260,2025-01-13,2025-06-03,Churned,1,3.00,10.00,2
+261,Sahra Warsame,Male,68,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,261,2025-07-20,,Active,1,5.00,135.00,0
+262,Khadija Barre,Female,52,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,262,2026-04-06,,Active,0,,120.00,1
+263,Abdi Gelle,Female,65,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,263,2025-08-08,,Active,1,4.00,180.00,0
+264,Khadija Warsame,Male,41,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,264,2025-10-26,,Active,0,,135.00,0
+265,Abdi Yusuf,Female,60,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,265,2026-04-01,2026-06-28,Churned,1,1.00,20.00,1
+266,Ahmed Dualeh,Male,46,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,266,2026-10-10,,Active,1,,120.00,1
+267,Ahmed Ibrahim,Female,20,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,267,2025-03-03,,Active,1,5.00,30.00,0
+268,Khadija Dualeh,Male,68,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,268,2026-06-02,,Active,1,4.00,105.00,0
+269,Fatima Barre,Male,45,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,269,2026-03-21,,Active,1,3.00,105.00,0
+270,Hassan Nur,Male,40,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,270,2026-07-23,,Active,0,,75.00,0
+271,Amina Gelle,Female,21,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,271,2025-03-13,2025-12-27,Churned,1,1.00,20.00,1
+272,Fatima Nur,Male,67,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,272,2025-01-04,,Active,0,,30.00,0
+273,Fatima Ismail,Female,42,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,273,2026-01-29,,Active,1,3.00,90.00,1
+274,Abdi Farah,Male,18,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,274,2025-01-16,,Active,1,5.00,105.00,0
+275,Amina Osman,Male,24,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,275,2026-06-05,,Active,1,5.00,180.00,0
+276,Amina Farah,Male,36,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,276,2025-08-01,,Active,1,3.00,70.00,1
+277,Fatima Ibrahim,Male,46,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,277,2025-11-28,,Active,0,,50.00,1
+278,Khadija Nur,Female,37,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,278,2026-03-24,,Active,0,,135.00,0
+279,Sahra Gelle,Female,28,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,279,2025-07-16,,Active,1,3.00,180.00,0
+280,Fatima Farah,Female,55,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,280,2026-11-01,,Active,0,,70.00,1
+281,Khadija Osman,Female,49,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,281,2025-01-23,2025-09-29,Churned,1,2.00,0.00,3
+282,Abdi Nur,Male,27,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,282,2025-10-08,2025-11-26,Churned,1,,20.00,1
+283,Halima Nur,Male,27,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,283,2026-05-08,,Active,0,,135.00,0
+284,Abdi Yusuf,Male,38,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,284,2025-04-05,,Active,1,3.00,135.00,0
+285,Fatima Osman,Female,57,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,285,2026-03-15,2026-05-24,Churned,1,,45.00,2
+286,Khadija Nur,Female,24,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,286,2025-02-20,,Active,1,3.00,120.00,1
+287,Mohamed Osman,Female,69,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,287,2025-03-22,,Active,1,3.00,135.00,0
+288,Abdi Nur,Male,23,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,288,2026-10-02,,Active,1,3.00,105.00,0
+289,Hassan Ibrahim,Female,27,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,289,2026-05-18,2026-11-08,Churned,1,3.00,10.00,2
+290,Fatima Warsame,Male,60,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,290,2026-07-24,,Active,1,4.00,180.00,0
+291,Abdi Dualeh,Female,48,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,291,2025-09-24,,Active,1,5.00,120.00,1
+292,Khadija Farah,Male,27,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,292,2025-07-23,2026-06-16,Churned,1,1.00,90.00,1
+293,Ali Dualeh,Female,63,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,293,2025-11-29,2026-06-06,Churned,1,3.00,180.00,0
+294,Hassan Nur,Male,65,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,294,2026-07-22,2027-03-10,Churned,0,,0.00,3
+295,Ali Ismail,Female,56,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,295,2025-12-19,,Active,0,,135.00,0
+296,Fatima Ibrahim,Male,21,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,296,2026-04-14,,Active,1,4.00,135.00,0
+297,Sahra Farah,Female,32,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,297,2026-01-23,,Active,1,4.00,180.00,0
+298,Amina Nur,Female,55,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,298,2026-09-13,2027-05-29,Churned,1,1.00,135.00,0
+299,Halima Osman,Male,65,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,299,2025-06-13,,Active,0,,60.00,2
+300,Ali Osman,Female,44,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,300,2026-08-18,,Active,1,4.00,105.00,0
+301,Amina Ismail,Male,36,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,301,2025-10-21,,Active,1,,135.00,0
+302,Hassan Osman,Male,67,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,302,2026-05-08,2027-01-30,Churned,1,2.00,180.00,0
+303,Hassan Ismail,Male,38,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,303,2024-12-12,,Active,1,,75.00,0
+304,Ali Gelle,Female,39,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,304,2026-01-02,,Active,0,,180.00,0
+305,Fatima Yusuf,Female,48,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,305,2026-02-21,,Active,1,5.00,135.00,0
+306,Halima Dualeh,Male,49,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,306,2024-12-16,,Active,1,,75.00,0
+307,Khadija Dualeh,Female,36,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,307,2026-03-06,2026-10-24,Churned,1,3.00,50.00,1
+308,Khadija Dualeh,Male,44,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,308,2025-06-17,,Active,1,5.00,120.00,1
+309,Abdi Dualeh,Female,39,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,309,2025-10-20,,Active,1,4.00,105.00,0
+310,Mohamed Yusuf,Male,50,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,310,2025-05-02,,Active,1,3.00,90.00,1
+311,Fatima Barre,Male,28,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,311,2026-10-06,,Active,0,,90.00,1
+312,Hassan Barre,Female,65,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,312,2025-07-20,,Active,0,,70.00,1
+313,Amina Osman,Male,35,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,313,2026-01-23,,Active,0,,30.00,0
+314,Amina Warsame,Female,41,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,314,2025-08-14,,Active,1,4.00,105.00,0
+315,Abdi Dualeh,Female,42,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,315,2026-01-06,,Active,1,,180.00,0
+316,Fatima Gelle,Female,29,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,316,2026-01-14,2026-02-14,Churned,1,3.00,90.00,1
+317,Amina Yusuf,Female,26,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,317,2026-09-12,,Active,1,4.00,135.00,0
+318,Halima Gelle,Male,24,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,318,2025-08-24,,Active,0,,120.00,1
+319,Khadija Ibrahim,Female,23,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,319,2026-07-27,,Active,1,3.00,75.00,0
+320,Amina Yusuf,Female,65,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,320,2026-09-20,,Active,1,5.00,30.00,0
+321,Ahmed Ismail,Female,18,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,321,2025-02-07,,Active,0,,30.00,0
+322,Ahmed Nur,Female,56,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,322,2025-09-01,,Active,1,5.00,135.00,0
+323,Khadija Yusuf,Female,34,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,323,2025-12-19,,Active,0,,105.00,0
+324,Fatima Ibrahim,Male,25,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,324,2026-07-31,,Active,1,,75.00,0
+325,Fatima Nur,Male,50,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,325,2025-12-14,,Active,0,,70.00,1
+326,Amina Ismail,Female,21,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,326,2025-10-07,,Active,1,5.00,180.00,0
+327,Ali Yusuf,Female,39,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,327,2025-12-22,,Active,0,,120.00,1
+328,Halima Ibrahim,Female,42,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,328,2025-11-12,2026-10-05,Churned,1,2.00,70.00,1
+329,Ali Dualeh,Female,21,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,329,2025-09-22,2026-07-31,Churned,1,,50.00,1
+330,Abdi Warsame,Female,54,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,330,2025-12-25,,Active,1,,25.00,2
+331,Ahmed Warsame,Female,54,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,331,2026-05-11,,Active,0,,135.00,0
+332,Amina Barre,Female,54,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,332,2025-06-03,,Active,0,,105.00,0
+333,Halima Yusuf,Male,20,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,333,2025-05-04,,Active,1,,90.00,1
+334,Fatima Ibrahim,Male,43,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,334,2026-06-27,2027-03-04,Churned,1,,20.00,1
+335,Halima Gelle,Male,63,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,335,2025-12-28,,Active,0,,135.00,0
+336,Khadija Farah,Male,25,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,336,2025-06-02,,Active,0,,135.00,0
+337,Hassan Gelle,Male,61,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,337,2026-09-18,,Active,1,4.00,135.00,0
+338,Sahra Dualeh,Female,23,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,338,2025-09-28,,Active,0,,120.00,1
+339,Khadija Ibrahim,Female,36,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,339,2026-05-07,,Active,1,3.00,180.00,0
+340,Ali Barre,Female,40,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,340,2025-06-26,,Active,0,,75.00,0
+341,Ahmed Gelle,Female,29,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,341,2026-08-18,,Active,0,,105.00,0
+342,Halima Warsame,Female,45,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,342,2025-07-03,,Active,0,,70.00,1
+343,Halima Osman,Female,65,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,343,2026-05-21,,Active,0,,70.00,1
+344,Halima Dualeh,Female,38,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,344,2026-05-30,,Active,1,3.00,20.00,1
+345,Ahmed Dualeh,Male,45,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,345,2026-08-28,,Active,0,,135.00,0
+346,Hassan Barre,Female,60,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,346,2025-05-10,,Active,0,,120.00,1
+347,Abdi Ismail,Female,59,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,347,2025-03-29,,Active,1,,135.00,0
+348,Hassan Osman,Male,66,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,348,2025-03-11,,Active,1,4.00,180.00,0
+349,Sahra Ibrahim,Male,24,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,349,2025-04-08,,Active,1,5.00,105.00,0
+350,Mohamed Osman,Female,34,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,350,2025-04-14,2026-01-26,Churned,1,1.00,10.00,2
+351,Hassan Farah,Female,42,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,351,2026-10-11,,Active,1,5.00,180.00,0
+352,Amina Dualeh,Male,44,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,352,2026-04-14,,Active,0,,135.00,0
+353,Abdi Dualeh,Male,48,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,353,2026-06-17,,Active,0,,20.00,1
+354,Amina Ismail,Male,46,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,354,2026-07-23,,Active,0,,180.00,0
+355,Ali Yusuf,Male,65,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,355,2024-12-19,,Active,0,,180.00,0
+356,Sahra Ismail,Female,61,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,356,2026-05-20,,Active,1,,75.00,0
+357,Fatima Warsame,Male,38,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,357,2025-06-19,,Active,0,,135.00,0
+358,Fatima Gelle,Female,19,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,358,2025-12-15,2026-02-07,Churned,1,1.00,30.00,0
+359,Mohamed Dualeh,Female,35,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,359,2026-04-11,2027-01-16,Churned,1,2.00,60.00,2
+360,Abdi Osman,Female,30,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,360,2026-01-17,,Active,1,4.00,105.00,0
+361,Fatima Warsame,Female,36,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,361,2026-06-14,,Active,1,,30.00,0
+362,Sahra Osman,Male,21,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,362,2026-08-13,,Active,1,3.00,105.00,0
+363,Khadija Osman,Male,18,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,363,2026-02-13,2026-12-16,Churned,0,,0.00,3
+364,Abdi Osman,Male,62,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,364,2026-09-21,2026-11-24,Churned,1,3.00,120.00,1
+365,Amina Osman,Male,65,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,365,2025-05-23,,Active,0,,105.00,0
+366,Mohamed Gelle,Male,55,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,366,2025-04-18,,Active,0,,135.00,0
+367,Abdi Dualeh,Female,18,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,367,2025-12-06,,Active,0,,105.00,0
+368,Khadija Osman,Female,34,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,368,2025-05-25,2026-02-20,Churned,1,1.00,0.00,3
+369,Abdi Ibrahim,Female,29,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,369,2026-10-20,,Active,1,5.00,105.00,0
+370,Sahra Ibrahim,Male,68,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,370,2025-09-30,,Active,0,,20.00,1
+371,Sahra Warsame,Male,52,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,371,2025-08-23,2026-04-14,Churned,1,,45.00,2
+372,Amina Osman,Male,22,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,372,2025-06-23,,Active,1,5.00,105.00,0
+373,Fatima Nur,Male,55,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,373,2025-02-19,,Active,1,5.00,135.00,0
+374,Ali Gelle,Female,52,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,374,2025-12-20,,Active,0,,50.00,1
+375,Hassan Ibrahim,Female,36,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,375,2025-09-01,,Active,0,,135.00,0
+376,Hassan Yusuf,Female,31,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,376,2025-11-09,,Active,0,,75.00,0
+377,Mohamed Farah,Female,30,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,377,2026-06-08,,Active,1,5.00,105.00,0
+378,Mohamed Gelle,Female,27,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,378,2026-02-02,,Active,0,,180.00,0
+379,Mohamed Nur,Male,31,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,379,2025-11-15,,Active,1,5.00,135.00,0
+380,Mohamed Warsame,Male,43,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,380,2026-10-04,,Active,1,5.00,180.00,0
+381,Sahra Farah,Male,62,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,381,2026-05-16,,Active,1,3.00,45.00,2
+382,Mohamed Warsame,Male,46,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,382,2026-05-19,,Active,0,,105.00,0
+383,Mohamed Nur,Male,51,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,383,2026-03-16,,Active,1,3.00,180.00,0
+384,Sahra Warsame,Male,39,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,384,2026-08-03,,Active,1,4.00,50.00,1
+385,Fatima Yusuf,Female,44,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,385,2025-11-25,,Active,0,,180.00,0
+386,Amina Dualeh,Male,38,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,386,2026-08-22,,Active,0,,135.00,0
+387,Ali Barre,Female,33,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,387,2025-10-18,,Active,1,5.00,120.00,1
+388,Fatima Barre,Female,36,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,388,2026-02-07,,Active,0,,120.00,1
+389,Hassan Ismail,Male,64,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,389,2026-02-01,,Active,0,,90.00,1
+390,Khadija Warsame,Female,63,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,390,2024-12-20,2025-11-10,Churned,1,3.00,45.00,2
+391,Sahra Osman,Female,19,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,391,2024-12-17,,Active,1,3.00,135.00,0
+392,Mohamed Ismail,Female,53,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,392,2025-04-13,,Active,1,4.00,20.00,1
+393,Fatima Yusuf,Male,42,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,393,2025-09-01,2026-06-25,Churned,1,3.00,70.00,1
+394,Sahra Barre,Male,39,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,394,2026-04-18,,Active,0,,75.00,0
+395,Abdi Warsame,Female,61,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,395,2025-02-25,,Active,1,4.00,70.00,1
+396,Amina Dualeh,Male,19,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,396,2026-07-31,,Active,1,5.00,30.00,0
+397,Sahra Warsame,Male,51,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,397,2025-08-09,,Active,0,,50.00,1
+398,Fatima Farah,Male,48,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,398,2024-12-04,,Active,1,3.00,135.00,0
+399,Khadija Dualeh,Male,45,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,399,2026-07-13,,Active,1,3.00,75.00,0
+400,Ali Osman,Male,44,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,400,2026-09-30,2027-03-28,Churned,1,3.00,30.00,0
+401,Khadija Gelle,Male,46,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,401,2025-12-11,,Active,1,,120.00,1
+402,Ahmed Ibrahim,Female,39,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,402,2026-01-24,,Active,0,,135.00,0
+403,Abdi Warsame,Female,37,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,403,2025-12-07,,Active,0,,75.00,0
+404,Amina Warsame,Female,57,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,404,2026-04-01,,Active,1,4.00,75.00,0
+405,Abdi Yusuf,Male,65,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,405,2025-09-15,,Active,1,5.00,135.00,0
+406,Sahra Osman,Female,44,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,406,2025-12-26,,Active,1,,90.00,1
+407,Sahra Dualeh,Female,44,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,407,2026-08-13,,Active,0,,180.00,0
+408,Ahmed Yusuf,Female,35,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,408,2026-06-19,,Active,0,,180.00,0
+409,Ali Warsame,Male,53,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,409,2025-08-04,,Active,0,,75.00,0
+410,Mohamed Dualeh,Male,19,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,410,2025-09-10,,Active,0,,135.00,0
+411,Halima Osman,Female,53,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,411,2025-11-18,,Active,1,,135.00,0
+412,Ali Gelle,Male,32,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,412,2026-08-26,,Active,0,,30.00,0
+413,Hassan Ismail,Female,55,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,413,2026-03-10,,Active,1,5.00,30.00,0
+414,Khadija Ibrahim,Male,51,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,414,2025-10-12,,Active,1,3.00,75.00,0
+415,Khadija Barre,Female,40,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,415,2026-01-04,,Active,0,,180.00,0
+416,Fatima Ibrahim,Female,29,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,416,2026-05-28,,Active,1,5.00,105.00,0
+417,Abdi Osman,Female,42,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,417,2026-02-04,2026-11-05,Churned,1,3.00,10.00,2
+418,Halima Farah,Male,68,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,418,2026-03-22,,Active,0,,180.00,0
+419,Mohamed Yusuf,Male,56,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,419,2025-08-27,,Active,1,5.00,180.00,0
+420,Ali Gelle,Female,45,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,420,2025-04-01,,Active,0,,75.00,0
+421,Halima Barre,Female,44,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,421,2026-07-03,,Active,1,,30.00,0
+422,Fatima Farah,Female,65,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,422,2025-03-25,,Active,1,5.00,90.00,1
+423,Ahmed Ismail,Female,45,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,423,2026-02-16,,Active,0,,105.00,0
+424,Ahmed Osman,Male,46,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,424,2025-12-06,,Active,0,,135.00,0
+425,Abdi Ismail,Male,18,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,425,2025-07-31,,Active,0,,120.00,1
+426,Sahra Nur,Male,32,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,426,2026-06-16,,Active,0,,180.00,0
+427,Fatima Dualeh,Male,66,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,427,2025-03-15,,Active,0,,135.00,0
+428,Abdi Ibrahim,Male,44,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,428,2026-01-15,,Active,1,3.00,105.00,0
+429,Hassan Nur,Female,36,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,429,2026-05-31,,Active,0,,105.00,0
+430,Halima Osman,Male,36,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,430,2025-12-24,,Active,0,,20.00,1
+431,Hassan Dualeh,Male,47,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,431,2025-11-08,2026-05-30,Churned,0,,20.00,1
+432,Halima Gelle,Female,23,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,432,2025-06-25,,Active,0,,30.00,0
+433,Abdi Warsame,Female,19,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,433,2025-04-07,,Active,1,5.00,25.00,2
+434,Mohamed Ibrahim,Female,62,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,434,2026-06-19,2026-11-28,Churned,1,2.00,120.00,1
+435,Halima Barre,Female,56,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,435,2026-03-31,,Active,0,,30.00,0
+436,Fatima Osman,Female,66,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,436,2026-08-16,2027-02-07,Churned,1,,10.00,2
+437,Halima Yusuf,Female,38,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,437,2026-03-15,,Active,1,4.00,135.00,0
+438,Ali Farah,Female,37,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,438,2026-04-07,,Active,1,3.00,30.00,0
+439,Mohamed Ismail,Female,25,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,439,2025-07-11,,Active,0,,50.00,1
+440,Abdi Barre,Male,37,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,440,2026-03-29,,Active,0,,135.00,0
+441,Amina Gelle,Male,69,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,441,2025-05-25,,Active,1,5.00,30.00,0
+442,Fatima Yusuf,Female,50,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,442,2025-12-05,,Active,1,5.00,50.00,1
+443,Hassan Ismail,Male,22,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,443,2026-05-21,,Active,1,5.00,50.00,1
+444,Sahra Warsame,Female,41,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,444,2026-06-17,2026-08-12,Churned,1,,30.00,0
+445,Hassan Osman,Male,55,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,445,2025-08-30,,Active,1,5.00,135.00,0
+446,Khadija Osman,Female,31,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,446,2025-03-02,,Active,0,,105.00,0
+447,Amina Ismail,Male,59,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,447,2026-10-19,,Active,0,,30.00,0
+448,Khadija Farah,Female,47,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,448,2025-10-20,,Active,0,,105.00,0
+449,Fatima Barre,Male,54,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,449,2026-09-04,,Active,1,3.00,135.00,0
+450,Mohamed Dualeh,Female,27,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,450,2025-06-08,,Active,1,4.00,70.00,1
+451,Hassan Warsame,Female,59,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,451,2026-08-06,,Active,1,4.00,75.00,0
+452,Ahmed Barre,Male,45,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,452,2025-04-11,,Active,0,,180.00,0
+453,Abdi Ismail,Male,25,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,453,2026-03-14,,Active,1,3.00,135.00,0
+454,Fatima Warsame,Male,27,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,454,2024-12-18,,Active,1,3.00,120.00,1
+455,Khadija Barre,Male,50,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,455,2025-10-08,2026-09-02,Churned,1,3.00,120.00,1
+456,Halima Farah,Male,21,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,456,2025-04-20,2025-12-22,Churned,1,3.00,20.00,1
+457,Mohamed Osman,Male,59,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,457,2026-06-11,,Active,0,,105.00,0
+458,Sahra Dualeh,Female,45,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,458,2025-07-02,2026-01-30,Churned,1,3.00,60.00,2
+459,Mohamed Barre,Female,64,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,459,2026-02-09,,Active,1,3.00,180.00,0
+460,Halima Warsame,Female,33,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,460,2025-01-09,,Active,1,5.00,75.00,0
+461,Halima Barre,Female,23,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,461,2025-10-14,,Active,1,4.00,30.00,0
+462,Halima Gelle,Female,19,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,462,2025-02-18,,Active,1,4.00,90.00,1
+463,Hassan Yusuf,Female,57,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,463,2025-01-06,,Active,1,,180.00,0
+464,Ahmed Barre,Male,54,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,464,2026-09-28,,Active,0,,180.00,0
+465,Ahmed Farah,Male,34,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,465,2026-01-26,,Active,0,,50.00,1
+466,Hassan Dualeh,Male,19,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,466,2026-07-27,,Active,0,,20.00,1
+467,Halima Barre,Male,30,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,467,2026-09-30,,Active,1,,135.00,0
+468,Amina Nur,Male,35,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,468,2025-08-13,,Active,0,,105.00,0
+469,Hassan Ismail,Male,26,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,469,2025-07-19,,Active,0,,120.00,1
+470,Ali Barre,Male,49,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,470,2026-09-25,,Active,0,,105.00,0
+471,Mohamed Barre,Male,21,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,471,2024-12-22,,Active,0,,90.00,1
+472,Mohamed Ismail,Female,30,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,472,2025-01-01,2025-10-20,Churned,1,3.00,45.00,2
+473,Hassan Farah,Male,53,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,473,2025-12-25,,Active,1,5.00,30.00,0
+474,Khadija Osman,Female,27,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,474,2025-03-16,2025-09-28,Churned,1,2.00,30.00,0
+475,Halima Warsame,Female,44,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,475,2026-07-10,,Active,1,5.00,30.00,0
+476,Halima Gelle,Female,35,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,476,2025-12-28,,Active,1,5.00,75.00,0
+477,Hassan Ibrahim,Female,26,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,477,2025-02-07,2025-04-23,Churned,1,3.00,30.00,0
+478,Sahra Barre,Male,41,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,478,2026-06-18,,Active,1,,75.00,0
+479,Ahmed Farah,Male,26,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,479,2025-10-03,,Active,1,3.00,180.00,0
+480,Amina Ismail,Male,40,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,480,2024-12-25,,Active,0,,75.00,0
+481,Amina Barre,Female,38,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,481,2026-04-24,,Active,1,,180.00,0
+482,Ali Farah,Female,45,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,482,2025-11-13,2026-01-10,Churned,1,2.00,180.00,0
+483,Fatima Warsame,Female,32,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,483,2026-07-25,,Active,1,,60.00,2
+484,Amina Osman,Male,46,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,484,2026-07-14,2026-08-18,Churned,1,,180.00,0
+485,Abdi Ismail,Female,59,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,485,2025-06-11,,Active,1,,30.00,0
+486,Hassan Gelle,Male,49,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,486,2026-02-14,,Active,1,5.00,135.00,0
+487,Abdi Gelle,Female,47,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,487,2025-10-27,,Active,0,,75.00,0
+488,Sahra Osman,Female,35,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,488,2025-06-17,,Active,1,4.00,70.00,1
+489,Fatima Ibrahim,Male,32,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,489,2025-02-22,,Active,0,,105.00,0
+490,Sahra Osman,Female,55,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,490,2026-04-07,,Active,1,,135.00,0
+491,Ahmed Warsame,Female,47,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,491,2025-06-12,2026-03-11,Churned,1,1.00,70.00,1
+492,Khadija Gelle,Male,58,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,492,2026-09-03,,Active,0,,135.00,0
+493,Amina Farah,Male,36,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,493,2026-09-02,2027-07-26,Churned,1,,10.00,2
+494,Fatima Ismail,Female,49,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,494,2025-02-15,,Active,1,4.00,75.00,0
+495,Sahra Nur,Male,26,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,495,2026-07-09,,Active,0,,105.00,0
+496,Ahmed Dualeh,Male,42,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,496,2026-08-20,,Active,0,,135.00,0
+497,Amina Dualeh,Male,60,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,497,2025-11-16,,Active,0,,120.00,1
+498,Abdi Dualeh,Female,51,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,498,2025-10-01,,Active,1,5.00,105.00,0
+499,Mohamed Farah,Female,27,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,499,2026-05-11,,Active,1,4.00,180.00,0
+500,Sahra Dualeh,Female,42,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,500,2025-08-15,2026-02-18,Churned,1,2.00,50.00,1
+501,Sahra Barre,Male,20,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,501,2025-04-16,,Active,0,,75.00,0
+502,Amina Warsame,Female,59,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,502,2025-08-20,2026-04-01,Churned,1,1.00,20.00,1
+503,Mohamed Nur,Male,48,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,503,2025-08-10,,Active,0,,30.00,0
+504,Amina Ibrahim,Female,19,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,504,2025-10-23,,Active,0,,180.00,0
+505,Khadija Ibrahim,Male,51,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,505,2026-01-23,2026-09-12,Churned,1,3.00,10.00,2
+506,Ahmed Warsame,Female,65,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,506,2025-03-13,2025-08-19,Churned,1,1.00,30.00,0
+507,Sahra Yusuf,Female,46,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,507,2025-09-09,,Active,1,3.00,75.00,0
+508,Sahra Dualeh,Male,55,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,508,2025-07-21,,Active,0,,75.00,0
+509,Abdi Gelle,Female,54,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,509,2026-03-03,,Active,0,,135.00,0
+510,Khadija Yusuf,Female,57,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,510,2025-09-30,,Active,1,4.00,75.00,0
+511,Ali Dualeh,Female,58,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,511,2025-07-19,,Active,1,4.00,180.00,0
+512,Hassan Gelle,Male,59,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,512,2025-08-04,,Active,1,4.00,105.00,0
+513,Ahmed Farah,Female,59,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,513,2026-04-11,,Active,1,3.00,30.00,0
+514,Amina Barre,Female,41,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,514,2025-06-18,,Active,1,4.00,75.00,0
+515,Amina Barre,Female,62,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,515,2024-12-08,,Active,0,,70.00,1
+516,Ahmed Yusuf,Female,41,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,516,2026-02-15,,Active,0,,30.00,0
+517,Khadija Osman,Male,64,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,517,2026-07-29,,Active,1,5.00,105.00,0
+518,Ahmed Ismail,Male,54,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,518,2026-05-19,,Active,0,,70.00,1
+519,Ahmed Warsame,Female,68,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,519,2026-04-02,2026-06-11,Churned,1,1.00,10.00,2
+520,Halima Barre,Male,53,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,520,2025-08-09,2025-12-30,Churned,1,,45.00,2
+521,Fatima Ibrahim,Male,36,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,521,2025-12-11,,Active,0,,105.00,0
+522,Mohamed Dualeh,Female,53,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,522,2026-09-17,,Active,1,5.00,75.00,0
+523,Sahra Farah,Female,66,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,523,2026-10-10,,Active,0,,135.00,0
+524,Khadija Yusuf,Female,32,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,524,2026-10-13,,Active,1,3.00,180.00,0
+525,Halima Dualeh,Female,56,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,525,2026-05-08,,Active,0,,105.00,0
+526,Abdi Farah,Male,41,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,526,2025-10-11,,Active,1,5.00,50.00,1
+527,Hassan Osman,Male,68,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,527,2026-06-07,,Active,1,4.00,180.00,0
+528,Halima Ismail,Male,18,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,528,2026-10-10,2027-04-04,Churned,1,2.00,10.00,2
+529,Ali Warsame,Male,45,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,529,2025-06-26,2025-10-24,Churned,1,2.00,35.00,2
+530,Ali Yusuf,Male,23,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,530,2026-08-16,,Active,1,5.00,50.00,1
+531,Ahmed Dualeh,Male,57,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,531,2025-05-18,,Active,1,3.00,180.00,0
+532,Amina Barre,Female,68,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,532,2025-12-09,,Active,0,,75.00,0
+533,Khadija Ismail,Female,54,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,533,2026-10-09,,Active,0,,75.00,0
+534,Sahra Gelle,Female,68,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,534,2026-01-14,2026-02-27,Churned,0,,50.00,1
+535,Fatima Farah,Male,43,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,535,2025-08-20,2025-12-28,Churned,0,,20.00,1
+536,Fatima Gelle,Female,58,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,536,2026-07-27,,Active,0,,105.00,0
+537,Halima Osman,Female,65,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,537,2026-10-19,2027-04-24,Churned,1,3.00,180.00,0
+538,Ahmed Ismail,Female,39,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,538,2026-08-10,,Active,1,4.00,90.00,1
+539,Fatima Gelle,Female,42,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,539,2026-09-09,,Active,1,5.00,50.00,1
+540,Halima Nur,Female,52,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,540,2026-02-13,,Active,1,4.00,135.00,0
+541,Amina Nur,Female,38,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,541,2026-01-10,,Active,0,,75.00,0
+542,Abdi Farah,Female,28,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,542,2025-07-23,2026-02-24,Churned,1,1.00,10.00,2
+543,Khadija Barre,Female,25,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,543,2025-03-19,,Active,0,,105.00,0
+544,Halima Gelle,Female,47,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,544,2026-08-30,,Active,0,,120.00,1
+545,Hassan Farah,Male,25,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,545,2026-08-11,,Active,0,,70.00,1
+546,Sahra Barre,Male,37,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,546,2026-01-09,,Active,0,,135.00,0
+547,Ahmed Nur,Male,58,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,547,2024-12-22,2025-06-29,Churned,1,3.00,90.00,1
+548,Sahra Yusuf,Male,54,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,548,2025-08-12,,Active,1,4.00,135.00,0
+549,Abdi Nur,Female,58,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,549,2026-02-12,,Active,1,4.00,70.00,1
+550,Khadija Osman,Male,42,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,550,2026-02-07,,Active,0,,180.00,0
+551,Abdi Farah,Male,58,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,551,2025-02-13,2025-11-09,Churned,0,,25.00,2
+552,Halima Osman,Female,23,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,552,2025-10-11,2026-03-06,Churned,1,3.00,120.00,1
+553,Khadija Warsame,Male,41,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,553,2026-01-04,,Active,1,,75.00,0
+554,Amina Barre,Female,28,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,554,2026-06-04,,Active,0,,135.00,0
+555,Fatima Warsame,Male,50,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,555,2026-05-29,,Active,0,,135.00,0
+556,Ali Gelle,Female,37,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,556,2026-04-03,,Active,0,,75.00,0
+557,Ali Nur,Male,46,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,557,2025-05-24,,Active,1,5.00,50.00,1
+558,Ali Ismail,Male,25,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,558,2025-09-29,,Active,0,,70.00,1
+559,Amina Ismail,Male,23,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,559,2026-10-06,,Active,1,4.00,135.00,0
+560,Abdi Barre,Female,19,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,560,2025-09-18,,Active,0,,135.00,0
+561,Abdi Gelle,Male,47,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,561,2025-04-27,,Active,1,4.00,75.00,0
+562,Mohamed Farah,Female,50,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,562,2025-05-23,,Active,1,3.00,30.00,0
+563,Abdi Warsame,Male,18,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,563,2026-06-21,,Active,1,4.00,35.00,2
+564,Halima Barre,Male,35,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,564,2025-03-28,,Active,1,4.00,180.00,0
+565,Ahmed Gelle,Male,41,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,565,2026-08-01,,Active,0,,135.00,0
+566,Ali Dualeh,Female,26,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,566,2026-10-25,,Active,1,3.00,20.00,1
+567,Khadija Osman,Male,57,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,567,2026-10-28,,Active,0,,180.00,0
+568,Mohamed Osman,Female,62,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,568,2026-10-04,,Active,0,,105.00,0
+569,Ali Yusuf,Male,37,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,569,2025-06-27,,Active,1,5.00,75.00,0
+570,Sahra Nur,Female,46,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,570,2026-10-31,2027-05-15,Churned,1,1.00,0.00,3
+571,Ahmed Yusuf,Male,30,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,571,2025-06-27,,Active,1,3.00,105.00,0
+572,Amina Yusuf,Female,27,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,572,2026-02-24,,Active,1,,75.00,0
+573,Sahra Yusuf,Male,41,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,573,2025-12-18,,Active,1,3.00,120.00,1
+574,Sahra Yusuf,Male,26,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,574,2026-01-11,,Active,0,,135.00,0
+575,Khadija Osman,Male,52,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,575,2025-02-05,,Active,0,,135.00,0
+576,Halima Yusuf,Female,48,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,576,2025-12-24,,Active,1,3.00,75.00,0
+577,Mohamed Warsame,Male,34,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,577,2026-03-29,,Active,0,,90.00,1
+578,Ali Gelle,Male,31,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,578,2025-02-08,,Active,1,3.00,180.00,0
+579,Abdi Nur,Male,60,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,579,2026-03-09,,Active,0,,105.00,0
+580,Fatima Farah,Female,20,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,580,2026-03-25,,Active,0,,180.00,0
+581,Halima Osman,Female,43,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,581,2024-12-20,,Active,0,,180.00,0
+582,Fatima Osman,Male,35,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,582,2025-08-10,,Active,0,,180.00,0
+583,Halima Ismail,Male,32,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,583,2026-01-09,,Active,1,4.00,135.00,0
+584,Abdi Osman,Female,65,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,584,2026-04-24,,Active,0,,105.00,0
+585,Fatima Barre,Female,30,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,585,2026-02-09,,Active,0,,75.00,0
+586,Mohamed Gelle,Female,35,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,586,2025-05-28,2025-12-25,Churned,1,2.00,0.00,3
+587,Sahra Nur,Male,55,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,587,2025-05-09,,Active,1,5.00,75.00,0
+588,Mohamed Nur,Female,18,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,588,2024-12-12,,Active,0,,50.00,1
+589,Mohamed Yusuf,Male,60,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,589,2025-06-04,2025-10-19,Churned,1,1.00,30.00,0
+590,Halima Ibrahim,Male,50,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,590,2026-07-22,,Active,0,,75.00,0
+591,Ali Gelle,Female,67,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,591,2026-07-30,,Active,0,,180.00,0
+592,Khadija Barre,Female,34,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,592,2026-04-30,2027-03-20,Churned,0,,180.00,0
+593,Mohamed Ismail,Female,65,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,593,2025-04-10,,Active,1,4.00,90.00,1
+594,Hassan Dualeh,Male,22,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,594,2026-08-29,,Active,1,5.00,135.00,0
+595,Mohamed Osman,Female,35,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,595,2026-01-16,2026-10-21,Churned,0,,60.00,2
+596,Sahra Farah,Female,63,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,596,2026-10-19,,Active,1,5.00,75.00,0
+597,Khadija Warsame,Female,31,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,597,2025-08-06,,Active,1,5.00,75.00,0
+598,Mohamed Warsame,Female,44,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,598,2026-08-20,,Active,1,3.00,75.00,0
+599,Amina Ibrahim,Male,59,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,599,2026-06-24,,Active,1,3.00,180.00,0
+600,Amina Yusuf,Female,48,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,600,2025-09-14,,Active,0,,50.00,1
+601,Ahmed Nur,Male,41,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,601,2025-10-15,,Active,0,,75.00,0
+602,Sahra Yusuf,Male,36,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,602,2026-09-16,,Active,0,,180.00,0
+603,Fatima Ibrahim,Male,22,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,603,2026-03-02,,Active,0,,90.00,1
+604,Ahmed Yusuf,Female,32,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,604,2026-10-10,2027-01-07,Churned,1,1.00,50.00,1
+605,Fatima Farah,Male,30,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,605,2025-12-13,,Active,0,,135.00,0
+606,Halima Gelle,Female,64,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,606,2025-11-26,,Active,0,,105.00,0
+607,Amina Osman,Male,35,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,607,2026-09-06,,Active,1,5.00,30.00,0
+608,Halima Ibrahim,Female,69,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,608,2026-07-06,,Active,1,3.00,30.00,0
+609,Amina Ibrahim,Female,24,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,609,2025-11-19,,Active,1,,105.00,0
+610,Khadija Ismail,Male,39,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,610,2025-02-01,,Active,0,,70.00,1
+611,Khadija Osman,Female,55,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,611,2025-03-03,,Active,1,3.00,135.00,0
+612,Halima Nur,Female,46,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,612,2026-04-13,,Active,0,,105.00,0
+613,Abdi Ibrahim,Female,62,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,613,2025-07-21,2026-01-20,Churned,1,2.00,10.00,2
+614,Amina Ibrahim,Female,21,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,614,2026-08-15,2027-06-29,Churned,1,1.00,20.00,1
+615,Ali Farah,Female,58,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,615,2026-08-16,,Active,1,,135.00,0
+616,Sahra Farah,Female,31,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,616,2026-08-29,2026-12-19,Churned,1,3.00,20.00,1
+617,Abdi Osman,Male,42,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,617,2025-05-22,2025-11-13,Churned,1,1.00,50.00,1
+618,Abdi Farah,Female,45,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,618,2025-11-09,2026-06-07,Churned,0,,20.00,1
+619,Khadija Warsame,Female,56,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,619,2025-01-27,,Active,1,3.00,30.00,0
+620,Abdi Barre,Male,48,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,620,2025-02-28,,Active,0,,50.00,1
+621,Amina Ismail,Male,29,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,621,2026-03-22,,Active,0,,75.00,0
+622,Ahmed Ibrahim,Female,27,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,622,2026-05-29,,Active,0,,90.00,1
+623,Fatima Nur,Female,63,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,623,2026-02-10,,Active,0,,180.00,0
+624,Ali Ibrahim,Male,21,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,624,2026-07-06,2027-01-18,Churned,1,2.00,90.00,1
+625,Hassan Ismail,Female,59,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,625,2025-04-16,,Active,1,4.00,135.00,0
+626,Abdi Yusuf,Male,36,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,626,2025-04-15,2026-03-01,Churned,1,1.00,70.00,1
+627,Hassan Yusuf,Female,46,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,627,2026-09-10,2026-11-30,Churned,0,,20.00,1
+628,Mohamed Barre,Male,45,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,628,2026-07-09,2027-05-22,Churned,1,,10.00,2
+629,Sahra Ismail,Female,61,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,629,2025-12-12,,Active,0,,135.00,0
+630,Sahra Dualeh,Male,69,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,630,2026-03-25,,Active,1,,135.00,0
+631,Fatima Ismail,Female,45,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,631,2025-03-19,2025-07-07,Churned,0,,60.00,2
+632,Fatima Farah,Female,21,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,632,2026-05-27,,Active,1,3.00,75.00,0
+633,Halima Osman,Male,56,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,633,2025-07-10,,Active,0,,30.00,0
+634,Amina Warsame,Female,35,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,634,2024-12-18,,Active,0,,75.00,0
+635,Ali Warsame,Male,65,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,635,2026-01-28,2026-07-20,Churned,1,3.00,25.00,2
+636,Halima Gelle,Female,28,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,636,2025-06-01,2025-12-22,Churned,1,3.00,20.00,1
+637,Amina Ismail,Male,39,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,637,2025-11-22,2026-05-15,Churned,1,2.00,30.00,0
+638,Fatima Ismail,Female,18,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,638,2025-07-03,2026-02-13,Churned,1,1.00,30.00,0
+639,Abdi Farah,Female,42,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,639,2025-05-01,,Active,1,5.00,75.00,0
+640,Mohamed Warsame,Male,48,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,640,2025-07-27,,Active,0,,180.00,0
+641,Halima Dualeh,Female,36,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,641,2025-12-03,,Active,1,,120.00,1
+642,Sahra Gelle,Female,67,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,642,2026-08-23,2027-05-25,Churned,0,,70.00,1
+643,Fatima Ismail,Female,31,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,643,2025-08-15,,Active,0,,75.00,0
+644,Halima Yusuf,Female,29,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,644,2026-08-10,,Active,1,5.00,20.00,1
+645,Ahmed Nur,Female,52,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,645,2025-10-01,,Active,1,4.00,135.00,0
+646,Mohamed Ismail,Female,48,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,646,2025-06-29,2025-09-06,Churned,1,1.00,20.00,1
+647,Sahra Ibrahim,Male,62,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,647,2026-05-31,,Active,1,,75.00,0
+648,Hassan Warsame,Female,30,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,648,2025-02-26,,Active,0,,75.00,0
+649,Khadija Gelle,Male,67,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,649,2025-07-18,,Active,1,4.00,135.00,0
+650,Ali Gelle,Male,34,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,650,2025-02-05,,Active,1,4.00,180.00,0
+651,Fatima Dualeh,Male,53,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,651,2026-07-14,,Active,0,,90.00,1
+652,Mohamed Yusuf,Male,59,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,652,2025-03-29,,Active,0,,30.00,0
+653,Ali Ismail,Female,40,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,653,2026-02-03,,Active,1,5.00,120.00,1
+654,Amina Yusuf,Female,65,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,654,2025-02-22,2025-05-23,Churned,1,2.00,20.00,1
+655,Mohamed Dualeh,Female,20,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,655,2026-04-30,,Active,1,,75.00,0
+656,Mohamed Dualeh,Male,57,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,656,2026-08-25,2027-03-25,Churned,1,3.00,10.00,2
+657,Ali Farah,Female,41,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,657,2025-11-27,,Active,0,,120.00,1
+658,Ali Farah,Female,64,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,658,2026-03-10,,Active,0,,135.00,0
+659,Ahmed Ibrahim,Female,19,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,659,2026-09-20,2027-03-03,Churned,1,2.00,20.00,1
+660,Sahra Warsame,Male,18,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,660,2026-08-09,,Active,0,,50.00,1
+661,Sahra Gelle,Female,36,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,661,2025-06-05,2025-11-05,Churned,1,1.00,180.00,0
+662,Khadija Osman,Female,59,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,662,2025-02-14,2025-10-17,Churned,1,2.00,25.00,2
+663,Ahmed Barre,Male,19,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,663,2026-03-02,,Active,0,,180.00,0
+664,Mohamed Osman,Female,40,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,664,2025-09-05,,Active,1,3.00,75.00,0
+665,Abdi Barre,Male,58,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,665,2026-03-22,,Active,0,,30.00,0
+666,Ali Dualeh,Male,66,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,666,2025-07-18,,Active,1,5.00,135.00,0
+667,Abdi Ismail,Male,37,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,667,2025-02-04,,Active,0,,35.00,2
+668,Mohamed Ismail,Female,31,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,668,2026-06-26,,Active,1,,30.00,0
+669,Halima Dualeh,Male,59,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,669,2026-03-21,2026-08-02,Churned,1,,50.00,1
+670,Halima Ibrahim,Female,69,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,670,2025-12-13,,Active,0,,90.00,1
+671,Abdi Nur,Female,64,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,671,2025-02-28,2025-09-23,Churned,0,,180.00,0
+672,Fatima Dualeh,Female,55,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,672,2025-12-25,,Active,1,4.00,180.00,0
+673,Amina Gelle,Male,37,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,673,2025-09-12,,Active,0,,105.00,0
+674,Abdi Dualeh,Female,53,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,674,2026-05-02,,Active,0,,105.00,0
+675,Halima Yusuf,Male,51,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,675,2025-08-05,,Active,0,,135.00,0
+676,Mohamed Dualeh,Female,63,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,676,2025-01-15,,Active,1,,105.00,0
+677,Amina Yusuf,Female,45,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,677,2024-12-29,,Active,1,3.00,50.00,1
+678,Hassan Gelle,Male,37,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,678,2025-04-09,,Active,0,,105.00,0
+679,Sahra Warsame,Male,36,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,679,2025-03-10,,Active,0,,180.00,0
+680,Abdi Osman,Male,51,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,680,2024-12-07,,Active,0,,105.00,0
+681,Amina Nur,Male,62,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,681,2026-08-15,,Active,0,,180.00,0
+682,Abdi Ibrahim,Male,33,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,682,2026-06-12,2027-04-13,Churned,1,1.00,20.00,1
+683,Sahra Ibrahim,Male,36,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,683,2025-03-14,,Active,0,,105.00,0
+684,Mohamed Ibrahim,Female,60,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,684,2026-01-28,,Active,1,3.00,20.00,1
+685,Fatima Nur,Female,57,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,685,2025-03-26,,Active,1,3.00,135.00,0
+686,Khadija Ismail,Male,63,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,686,2026-03-09,2026-12-09,Churned,1,1.00,120.00,1
+687,Khadija Barre,Female,20,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,687,2025-01-26,,Active,1,4.00,105.00,0
+688,Hassan Osman,Male,34,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,688,2025-12-28,,Active,1,5.00,75.00,0
+689,Fatima Barre,Male,57,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,689,2026-08-26,,Active,0,,135.00,0
+690,Hassan Osman,Male,22,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,690,2025-03-18,,Active,0,,30.00,0
+691,Fatima Osman,Female,29,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,691,2026-05-12,2026-09-17,Churned,1,2.00,30.00,0
+692,Khadija Farah,Male,29,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,692,2026-09-06,,Active,1,3.00,105.00,0
+693,Hassan Barre,Female,69,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,693,2026-04-06,2026-06-30,Churned,1,3.00,20.00,1
+694,Khadija Yusuf,Female,38,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,694,2024-12-28,,Active,0,,30.00,0
+695,Abdi Dualeh,Male,65,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,695,2025-09-24,,Active,1,4.00,75.00,0
+696,Mohamed Farah,Female,24,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,696,2026-04-01,2027-02-06,Churned,1,3.00,20.00,1
+697,Khadija Ibrahim,Female,63,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,697,2025-08-19,,Active,1,3.00,135.00,0
+698,Amina Osman,Male,65,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,698,2026-06-25,,Active,1,4.00,105.00,0
+699,Sahra Yusuf,Female,21,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,699,2025-03-18,,Active,1,5.00,30.00,0
+700,Sahra Farah,Female,47,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,700,2025-12-19,,Active,0,,180.00,0
+701,Abdi Ismail,Male,68,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,701,2024-12-04,2025-02-15,Churned,1,3.00,25.00,2
+702,Halima Dualeh,Male,53,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,702,2025-03-11,2026-01-05,Churned,1,2.00,20.00,1
+703,Abdi Gelle,Male,26,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,703,2026-03-27,,Active,0,,105.00,0
+704,Halima Farah,Male,43,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,704,2026-05-09,,Active,0,,75.00,0
+705,Ahmed Yusuf,Female,59,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,705,2024-12-23,,Active,1,5.00,90.00,1
+706,Ali Dualeh,Male,48,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,706,2026-07-22,,Active,1,4.00,75.00,0
+707,Sahra Gelle,Female,59,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,707,2026-09-18,,Active,1,3.00,30.00,0
+708,Abdi Dualeh,Female,61,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,708,2025-02-12,2025-04-05,Churned,0,,10.00,2
+709,Ahmed Dualeh,Female,35,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,709,2025-12-25,,Active,0,,135.00,0
+710,Halima Dualeh,Male,66,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,710,2026-02-02,,Active,1,5.00,180.00,0
+711,Hassan Yusuf,Female,60,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,711,2026-01-26,2026-09-14,Churned,1,,20.00,1
+712,Amina Ismail,Male,29,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,712,2026-09-08,,Active,1,5.00,105.00,0
+713,Ali Yusuf,Male,43,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,713,2025-02-28,,Active,1,3.00,90.00,1
+714,Ali Ibrahim,Female,51,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,714,2025-01-29,,Active,0,,30.00,0
+715,Mohamed Dualeh,Female,26,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,715,2025-10-26,,Active,1,3.00,75.00,0
+716,Sahra Barre,Male,32,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,716,2025-03-23,,Active,0,,180.00,0
+717,Hassan Dualeh,Male,28,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,717,2026-06-14,,Active,1,5.00,135.00,0
+718,Amina Osman,Female,51,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,718,2026-05-20,,Active,0,,75.00,0
+719,Abdi Ibrahim,Female,19,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,719,2025-07-12,,Active,1,,30.00,0
+720,Abdi Osman,Male,47,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,720,2025-03-30,2025-06-08,Churned,1,1.00,20.00,1
+721,Hassan Warsame,Female,32,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,721,2025-07-29,,Active,1,4.00,35.00,2
+722,Ahmed Ibrahim,Female,49,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,722,2026-10-24,,Active,1,3.00,50.00,1
+723,Ahmed Gelle,Male,19,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,723,2026-03-26,,Active,0,,120.00,1
+724,Halima Osman,Male,18,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,724,2025-03-06,,Active,1,4.00,180.00,0
+725,Sahra Warsame,Male,35,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,725,2025-09-07,2026-04-22,Churned,1,3.00,0.00,3
+726,Fatima Yusuf,Male,44,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,726,2025-08-12,,Active,0,,105.00,0
+727,Ahmed Ismail,Male,53,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,727,2025-06-26,,Active,0,,30.00,0
+728,Ahmed Farah,Male,38,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,728,2025-07-27,2026-05-20,Churned,1,2.00,20.00,1
+729,Halima Osman,Male,58,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,729,2026-06-12,2026-12-02,Churned,1,3.00,120.00,1
+730,Sahra Dualeh,Female,58,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,730,2025-01-16,,Active,0,,135.00,0
+731,Sahra Warsame,Male,56,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,731,2025-01-30,2025-09-30,Churned,1,2.00,20.00,1
+732,Fatima Yusuf,Female,51,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,732,2024-12-19,,Active,0,,20.00,1
+733,Abdi Nur,Male,69,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,733,2026-04-08,,Active,0,,135.00,0
+734,Khadija Yusuf,Female,50,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,734,2025-03-06,,Active,1,4.00,30.00,0
+735,Mohamed Dualeh,Female,34,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,735,2025-05-16,,Active,1,5.00,180.00,0
+736,Abdi Osman,Male,66,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,736,2025-06-07,2025-08-16,Churned,1,2.00,50.00,1
+737,Abdi Ismail,Male,21,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,737,2026-10-04,2027-04-10,Churned,1,3.00,10.00,2
+738,Mohamed Osman,Female,32,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,738,2026-06-25,,Active,1,4.00,30.00,0
+739,Fatima Farah,Male,30,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,739,2026-07-21,,Active,1,5.00,105.00,0
+740,Sahra Nur,Male,18,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,740,2026-07-18,,Active,0,,135.00,0
+741,Ali Farah,Male,23,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,741,2025-10-13,2026-01-24,Churned,1,3.00,50.00,1
+742,Hassan Ismail,Female,58,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,742,2026-09-05,2027-04-16,Churned,0,,20.00,1
+743,Ahmed Farah,Male,54,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,743,2025-08-28,,Active,1,3.00,180.00,0
+744,Khadija Osman,Female,25,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,744,2025-01-02,,Active,0,,30.00,0
+745,Fatima Warsame,Male,20,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,745,2025-09-09,,Active,1,4.00,75.00,0
+746,Ahmed Dualeh,Male,33,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,746,2025-05-17,,Active,0,,30.00,0
+747,Hassan Dualeh,Male,23,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,747,2026-08-16,,Active,0,,135.00,0
+748,Ali Warsame,Male,62,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,748,2026-05-22,2026-11-12,Churned,1,1.00,20.00,1
+749,Fatima Barre,Male,35,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,749,2025-12-22,,Active,1,,180.00,0
+750,Khadija Dualeh,Male,45,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,750,2025-12-26,2026-06-16,Churned,0,,35.00,2
+751,Hassan Gelle,Male,40,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,751,2026-02-08,,Active,0,,180.00,0
+752,Ali Dualeh,Female,68,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,752,2026-05-20,2027-03-25,Churned,1,1.00,20.00,1
+753,Mohamed Dualeh,Female,21,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,753,2026-09-08,,Active,1,,180.00,0
+754,Mohamed Ismail,Female,58,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,754,2026-03-07,,Active,0,,135.00,0
+755,Amina Dualeh,Male,42,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,755,2025-04-13,2025-07-19,Churned,1,,10.00,2
+756,Mohamed Warsame,Female,45,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,756,2026-03-22,,Active,0,,135.00,0
+757,Halima Gelle,Male,39,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,757,2025-04-18,,Active,0,,180.00,0
+758,Sahra Gelle,Female,68,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,758,2026-02-07,2026-06-17,Churned,0,,20.00,1
+759,Abdi Gelle,Female,48,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,759,2026-10-17,,Active,0,,135.00,0
+760,Sahra Osman,Female,58,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,760,2024-12-07,,Active,0,,180.00,0
+761,Hassan Osman,Male,61,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,761,2025-08-10,,Active,0,,135.00,0
+762,Ali Dualeh,Male,40,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,762,2026-05-18,,Active,0,,70.00,1
+763,Mohamed Gelle,Male,46,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,763,2025-04-29,,Active,0,,75.00,0
+764,Ali Yusuf,Male,52,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,764,2025-04-14,,Active,1,5.00,30.00,0
+765,Sahra Warsame,Male,61,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,765,2026-04-09,,Active,1,5.00,180.00,0
+766,Hassan Osman,Female,49,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,766,2026-03-19,2026-04-19,Churned,1,,70.00,1
+767,Ahmed Ismail,Female,61,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,767,2025-11-13,,Active,1,4.00,105.00,0
+768,Hassan Farah,Male,29,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,768,2025-07-09,,Active,1,3.00,135.00,0
+769,Fatima Gelle,Male,52,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,769,2025-11-29,2026-01-03,Churned,1,,20.00,1
+770,Sahra Osman,Female,67,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,770,2024-12-04,2025-01-25,Churned,0,,10.00,2
+771,Halima Yusuf,Female,33,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,771,2025-09-19,,Active,0,,70.00,1
+772,Hassan Yusuf,Female,26,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,772,2026-08-02,,Active,0,,105.00,0
+773,Mohamed Farah,Female,26,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,773,2026-05-17,,Active,0,,75.00,0
+774,Abdi Yusuf,Male,35,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,774,2026-02-06,,Active,1,4.00,75.00,0
+775,Abdi Osman,Male,66,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,775,2026-08-09,,Active,0,,75.00,0
+776,Abdi Ibrahim,Female,49,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,776,2025-03-16,2025-07-20,Churned,1,2.00,120.00,1
+777,Ali Ismail,Female,69,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,777,2026-09-13,,Active,0,,105.00,0
+778,Fatima Dualeh,Female,22,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,778,2025-07-11,,Active,0,,30.00,0
+779,Mohamed Ismail,Female,41,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,779,2026-02-23,,Active,0,,120.00,1
+780,Abdi Ismail,Female,30,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,780,2025-07-23,,Active,0,,30.00,0
+781,Fatima Gelle,Male,42,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,781,2026-01-01,,Active,0,,180.00,0
+782,Ahmed Ismail,Male,45,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,782,2026-04-29,,Active,1,4.00,135.00,0
+783,Ali Ibrahim,Female,28,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,783,2026-07-16,,Active,0,,70.00,1
+784,Abdi Ismail,Male,58,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,784,2025-10-25,,Active,1,3.00,25.00,2
+785,Khadija Nur,Female,67,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,785,2025-06-22,,Active,1,,135.00,0
+786,Ali Gelle,Male,20,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,786,2025-06-19,2025-11-10,Churned,1,3.00,20.00,1
+787,Amina Warsame,Female,28,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,787,2026-06-14,,Active,0,,20.00,1
+788,Mohamed Gelle,Female,42,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,788,2026-02-06,,Active,1,5.00,105.00,0
+789,Ali Farah,Female,54,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,789,2025-11-27,,Active,0,,90.00,1
+790,Abdi Dualeh,Female,50,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,790,2025-05-11,,Active,1,3.00,120.00,1
+791,Fatima Yusuf,Male,46,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,791,2026-04-26,,Active,1,3.00,75.00,0
+792,Fatima Warsame,Male,47,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,792,2026-05-31,,Active,1,3.00,90.00,1
+793,Mohamed Gelle,Female,57,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,793,2025-05-16,,Active,1,3.00,120.00,1
+794,Amina Warsame,Female,42,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,794,2025-11-13,,Active,1,4.00,10.00,2
+795,Amina Ismail,Female,54,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,795,2025-06-17,,Active,0,,30.00,0
+796,Sahra Nur,Female,45,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,796,2026-08-30,,Active,1,,135.00,0
+797,Khadija Warsame,Female,32,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,797,2026-05-07,,Active,1,5.00,30.00,0
+798,Abdi Gelle,Female,29,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,798,2026-10-07,,Active,0,,180.00,0
+799,Hassan Farah,Male,37,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,799,2026-01-26,,Active,1,3.00,75.00,0
+800,Sahra Nur,Female,50,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,800,2026-05-08,,Active,1,,30.00,0
+801,Hassan Barre,Male,48,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,801,2026-06-05,,Active,0,,120.00,1
+802,Fatima Farah,Female,48,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,802,2025-05-07,,Active,1,5.00,30.00,0
+803,Abdi Ibrahim,Male,51,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,803,2025-04-02,,Active,1,5.00,105.00,0
+804,Ahmed Warsame,Female,69,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,804,2025-06-13,,Active,0,,50.00,1
+805,Sahra Ibrahim,Female,65,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,805,2026-03-24,,Active,0,,120.00,1
+806,Sahra Yusuf,Female,47,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,806,2025-10-31,,Active,1,3.00,180.00,0
+807,Ahmed Nur,Female,68,Mudug,Galkayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,807,2026-09-01,,Active,1,4.00,180.00,0
+808,Mohamed Yusuf,Male,59,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,808,2024-12-30,,Active,1,5.00,70.00,1
+809,Ali Dualeh,Female,64,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,809,2025-12-26,,Active,0,,120.00,1
+810,Sahra Osman,Female,65,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,810,2025-05-06,,Active,0,,105.00,0
+811,Halima Yusuf,Female,52,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,811,2025-04-22,,Active,0,,30.00,0
+812,Fatima Dualeh,Male,64,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,812,2026-07-07,,Active,0,,180.00,0
+813,Ahmed Osman,Female,55,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,813,2026-10-21,2027-08-30,Churned,1,,20.00,1
+814,Amina Warsame,Female,50,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,814,2025-04-29,,Active,0,,105.00,0
+815,Hassan Ismail,Female,48,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,815,2025-03-27,,Active,0,,105.00,0
+816,Hassan Barre,Female,62,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,816,2025-05-05,,Active,0,,75.00,0
+817,Ahmed Yusuf,Male,63,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,817,2026-04-12,,Active,1,5.00,20.00,1
+818,Mohamed Farah,Female,62,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,818,2025-11-19,2026-06-09,Churned,1,3.00,20.00,1
+819,Sahra Barre,Female,64,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,819,2025-03-28,,Active,1,4.00,75.00,0
+820,Amina Ibrahim,Male,31,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,820,2026-02-28,,Active,1,5.00,75.00,0
+821,Abdi Ibrahim,Female,25,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,821,2026-06-13,,Active,1,,105.00,0
+822,Sahra Yusuf,Male,36,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,822,2025-07-17,,Active,0,,30.00,0
+823,Halima Yusuf,Female,40,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,823,2026-10-23,,Active,0,,75.00,0
+824,Fatima Nur,Male,48,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,824,2026-06-30,,Active,0,,135.00,0
+825,Fatima Barre,Male,38,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,825,2026-04-29,2026-06-10,Churned,1,1.00,90.00,1
+826,Sahra Farah,Female,57,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,826,2025-12-10,,Active,0,,105.00,0
+827,Ali Dualeh,Male,56,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,827,2025-12-11,,Active,1,,75.00,0
+828,Ali Gelle,Female,49,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,828,2025-08-21,,Active,0,,75.00,0
+829,Ahmed Ibrahim,Male,52,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,829,2025-07-11,,Active,1,,135.00,0
+830,Khadija Barre,Female,27,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,830,2026-02-11,,Active,0,,180.00,0
+831,Fatima Farah,Male,35,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,831,2024-12-05,2025-05-27,Churned,1,1.00,25.00,2
+832,Hassan Ibrahim,Female,40,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,832,2025-11-02,,Active,0,,75.00,0
+833,Ali Yusuf,Male,54,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,833,2025-01-12,,Active,0,,70.00,1
+834,Ali Farah,Female,26,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,834,2026-06-18,,Active,0,,105.00,0
+835,Abdi Yusuf,Male,65,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,835,2026-05-14,2026-09-02,Churned,1,1.00,10.00,2
+836,Ali Yusuf,Male,24,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,836,2025-02-04,,Active,0,,70.00,1
+837,Ali Dualeh,Male,50,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,837,2026-10-12,,Active,1,4.00,75.00,0
+838,Khadija Dualeh,Male,58,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,838,2026-02-05,,Active,0,,20.00,1
+839,Ali Barre,Male,39,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,839,2026-10-02,2027-08-04,Churned,1,,70.00,1
+840,Hassan Ibrahim,Female,32,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,840,2026-02-23,2026-11-17,Churned,1,1.00,25.00,2
+841,Halima Yusuf,Female,63,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,841,2025-12-22,,Active,0,,120.00,1
+842,Ali Yusuf,Male,32,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,842,2026-04-16,,Active,1,,135.00,0
+843,Fatima Yusuf,Male,27,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,843,2026-02-17,,Active,1,,180.00,0
+844,Halima Farah,Male,31,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,844,2026-01-02,,Active,1,,75.00,0
+845,Ahmed Ismail,Male,24,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,845,2025-01-21,,Active,0,,50.00,1
+846,Fatima Ibrahim,Female,58,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,846,2025-06-17,,Active,1,,180.00,0
+847,Hassan Warsame,Female,20,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,847,2026-04-07,,Active,0,,180.00,0
+848,Fatima Ibrahim,Male,39,Maroodi Jeex,Hargeisa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,848,2026-06-11,,Active,1,3.00,180.00,0
+849,Hassan Ibrahim,Female,34,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,849,2026-06-08,,Active,0,,135.00,0
+850,Sahra Osman,Female,52,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,850,2026-08-05,,Active,0,,75.00,0
+851,Fatima Ismail,Female,53,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,851,2025-11-05,2026-02-03,Churned,1,2.00,45.00,2
+852,Mohamed Dualeh,Female,54,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,852,2025-07-07,,Active,1,3.00,120.00,1
+853,Khadija Osman,Male,41,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,853,2026-01-02,,Active,1,,120.00,1
+854,Abdi Barre,Male,59,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,854,2026-10-03,2027-05-08,Churned,1,,90.00,1
+855,Fatima Gelle,Male,61,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,855,2025-02-19,,Active,0,,180.00,0
+856,Halima Farah,Male,21,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,856,2025-12-03,,Active,1,3.00,30.00,0
+857,Fatima Osman,Female,46,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,857,2026-09-16,,Active,1,5.00,50.00,1
+858,Ahmed Ismail,Male,24,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,858,2024-12-20,,Active,1,4.00,135.00,0
+859,Sahra Farah,Female,38,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,859,2025-02-07,,Active,1,3.00,135.00,0
+860,Sahra Dualeh,Female,30,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,860,2026-01-22,,Active,0,,180.00,0
+861,Khadija Barre,Female,69,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,861,2025-10-06,,Active,0,,135.00,0
+862,Ahmed Nur,Female,43,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,862,2024-12-10,2025-06-16,Churned,1,3.00,20.00,1
+863,Abdi Dualeh,Male,37,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,863,2025-06-08,,Active,0,,90.00,1
+864,Halima Ibrahim,Female,49,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,864,2024-12-08,2025-08-22,Churned,1,3.00,20.00,1
+865,Khadija Warsame,Female,63,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,865,2026-05-20,,Active,0,,60.00,2
+866,Halima Gelle,Female,54,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,866,2025-09-14,2025-12-17,Churned,1,,70.00,1
+867,Sahra Farah,Female,31,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,867,2026-08-21,,Active,1,3.00,180.00,0
+868,Abdi Ibrahim,Female,46,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,868,2025-08-14,,Active,1,5.00,135.00,0
+869,Hassan Barre,Female,57,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,869,2026-07-25,,Active,0,,135.00,0
+870,Amina Barre,Female,61,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,870,2024-12-21,,Active,0,,135.00,0
+871,Hassan Farah,Female,33,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,871,2026-06-24,,Active,1,,90.00,1
+872,Khadija Yusuf,Female,20,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,872,2025-04-14,,Active,0,,105.00,0
+873,Amina Nur,Male,41,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,873,2025-07-11,2026-04-03,Churned,1,3.00,10.00,2
+874,Sahra Dualeh,Female,66,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,874,2025-06-23,,Active,0,,75.00,0
+875,Sahra Ismail,Male,45,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,875,2026-03-28,,Active,0,,135.00,0
+876,Abdi Osman,Female,39,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,876,2025-10-04,,Active,1,4.00,30.00,0
+877,Halima Ibrahim,Male,37,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,877,2025-03-10,,Active,0,,135.00,0
+878,Amina Gelle,Male,54,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,878,2026-04-18,2026-08-18,Churned,1,,70.00,1
+879,Hassan Ibrahim,Female,53,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,879,2025-08-25,2025-11-15,Churned,1,2.00,20.00,1
+880,Halima Ismail,Female,20,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,880,2026-05-21,,Active,1,3.00,180.00,0
+881,Abdi Farah,Male,67,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,881,2025-02-21,,Active,1,5.00,105.00,0
+882,Fatima Farah,Female,37,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,882,2025-07-15,,Active,1,3.00,75.00,0
+883,Hassan Ibrahim,Female,62,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,883,2025-01-25,2025-12-07,Churned,1,3.00,0.00,3
+884,Fatima Farah,Female,42,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,884,2026-01-06,,Active,0,,180.00,0
+885,Mohamed Osman,Female,28,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,885,2025-03-28,,Active,0,,70.00,1
+886,Sahra Yusuf,Male,19,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,886,2024-12-10,,Active,0,,50.00,1
+887,Hassan Ibrahim,Female,18,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,887,2026-04-21,2026-08-01,Churned,1,1.00,0.00,3
+888,Sahra Nur,Male,50,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,888,2026-02-09,,Active,0,,75.00,0
+889,Amina Ibrahim,Female,28,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,889,2025-07-01,,Active,0,,30.00,0
+890,Amina Ismail,Male,30,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,890,2025-03-14,,Active,1,4.00,180.00,0
+891,Halima Gelle,Female,53,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,891,2025-01-18,,Active,1,3.00,75.00,0
+892,Halima Yusuf,Male,52,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,892,2026-10-04,2027-02-13,Churned,1,1.00,70.00,1
+893,Abdi Gelle,Male,21,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,893,2026-02-14,,Active,0,,180.00,0
+894,Hassan Nur,Female,36,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,894,2025-06-23,,Active,1,3.00,20.00,1
+895,Mohamed Ibrahim,Male,24,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,895,2026-08-01,2027-06-23,Churned,1,,30.00,0
+896,Fatima Osman,Female,39,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,896,2026-07-29,,Active,0,,135.00,0
+897,Hassan Yusuf,Female,40,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,897,2026-01-28,2026-11-29,Churned,1,3.00,20.00,1
+898,Fatima Nur,Male,66,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,898,2026-03-29,,Active,1,4.00,135.00,0
+899,Ahmed Ismail,Male,22,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,899,2026-03-06,,Active,1,4.00,20.00,1
+900,Ali Yusuf,Female,55,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,900,2025-06-12,,Active,0,,135.00,0
+901,Sahra Barre,Male,43,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,901,2025-07-16,,Active,0,,180.00,0
+902,Amina Ibrahim,Male,20,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,902,2026-03-13,,Active,0,,135.00,0
+903,Halima Osman,Male,64,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,903,2026-05-20,,Active,1,3.00,75.00,0
+904,Amina Ibrahim,Female,65,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,904,2025-11-17,2026-06-21,Churned,1,2.00,90.00,1
+905,Sahra Nur,Male,23,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,905,2026-02-22,2026-07-09,Churned,0,,10.00,2
+906,Sahra Dualeh,Female,25,Mudug,Galkayo,SomLink Plus Mobile,Postpaid,25.00,One Year,906,2026-02-27,,Active,0,,75.00,0
+907,Fatima Warsame,Male,24,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,907,2025-12-13,,Active,1,3.00,120.00,1
+908,Hassan Nur,Female,34,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,908,2025-08-29,,Active,1,4.00,105.00,0
+909,Khadija Ibrahim,Female,36,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,909,2025-11-30,,Active,1,3.00,75.00,0
+910,Halima Dualeh,Male,51,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,910,2025-08-17,,Active,0,,70.00,1
+911,Ahmed Osman,Female,44,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,911,2025-08-02,2026-06-06,Churned,1,1.00,0.00,3
+912,Amina Ismail,Male,28,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,912,2025-06-27,,Active,0,,75.00,0
+913,Hassan Nur,Female,57,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,913,2025-11-10,2026-05-29,Churned,0,,45.00,2
+914,Mohamed Gelle,Female,55,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,914,2026-03-08,,Active,0,,180.00,0
+915,Khadija Osman,Female,44,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,915,2025-02-24,,Active,0,,105.00,0
+916,Halima Nur,Male,50,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,916,2025-08-13,2025-09-25,Churned,1,2.00,10.00,2
+917,Mohamed Farah,Female,22,Mudug,Galkayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,917,2026-06-21,,Active,0,,10.00,2
+918,Fatima Osman,Male,19,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,918,2025-02-09,,Active,1,4.00,180.00,0
+919,Halima Yusuf,Male,30,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,919,2026-02-03,,Active,0,,120.00,1
+920,Ali Nur,Male,44,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,920,2026-05-07,,Active,1,5.00,135.00,0
+921,Halima Warsame,Male,31,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,921,2026-02-26,,Active,0,,180.00,0
+922,Hassan Warsame,Female,59,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,922,2025-12-17,,Active,0,,75.00,0
+923,Khadija Ibrahim,Female,44,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,923,2025-11-27,,Active,0,,50.00,1
+924,Ahmed Ibrahim,Female,55,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,924,2026-08-20,,Active,0,,75.00,0
+925,Sahra Gelle,Female,25,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,925,2025-08-27,,Active,1,5.00,135.00,0
+926,Ahmed Yusuf,Male,21,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,926,2025-05-07,,Active,1,4.00,75.00,0
+927,Ahmed Dualeh,Male,22,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,927,2026-06-10,,Active,1,3.00,180.00,0
+928,Hassan Ibrahim,Female,52,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,928,2025-01-13,,Active,1,,75.00,0
+929,Amina Gelle,Male,65,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,929,2024-12-05,,Active,1,3.00,105.00,0
+930,Abdi Ismail,Male,20,Maroodi Jeex,Hargeisa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,930,2025-12-23,,Active,1,5.00,105.00,0
+931,Ahmed Gelle,Female,21,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,931,2025-10-04,,Active,1,4.00,20.00,1
+932,Ali Farah,Female,38,Maroodi Jeex,Hargeisa,SomLink Plus Mobile,Postpaid,25.00,One Year,932,2025-07-31,2026-02-05,Churned,1,2.00,25.00,2
+933,Abdi Farah,Female,50,Nugal,Garowe,SomLink Unlimited Pro,Postpaid,45.00,Two Year,933,2026-02-13,,Active,0,,135.00,0
+934,Ali Gelle,Female,54,Bari,Bosaso,SomLink Unlimited Pro,Postpaid,45.00,Two Year,934,2026-06-13,,Active,0,,45.00,2
+935,Sahra Gelle,Female,30,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,935,2025-12-04,2026-06-09,Churned,1,3.00,70.00,1
+936,Ali Nur,Male,56,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,936,2026-06-14,,Active,0,,135.00,0
+937,Halima Nur,Female,60,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,937,2025-10-20,,Active,1,5.00,135.00,0
+938,Amina Farah,Male,32,Hiran,Beledweyne,SomLink Unlimited Pro,Postpaid,45.00,Two Year,938,2026-01-02,,Active,0,,45.00,2
+939,Mohamed Barre,Male,41,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,939,2026-01-27,,Active,1,5.00,180.00,0
+940,Halima Osman,Male,63,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,940,2025-08-04,2025-09-09,Churned,1,1.00,20.00,1
+941,Abdi Osman,Female,46,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,941,2025-05-26,,Active,1,5.00,70.00,1
+942,Hassan Barre,Female,28,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,942,2026-01-19,,Active,1,5.00,135.00,0
+943,Abdi Ismail,Male,62,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,943,2026-10-21,,Active,1,,135.00,0
+944,Abdi Dualeh,Male,22,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,944,2025-08-14,2026-02-21,Churned,1,1.00,70.00,1
+945,Ali Warsame,Male,69,Lower Juba,Kismayo,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,945,2025-01-21,2025-08-24,Churned,1,2.00,60.00,2
+946,Ahmed Osman,Male,65,Lower Juba,Kismayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,946,2025-02-04,,Active,1,3.00,105.00,0
+947,Hassan Farah,Male,31,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,947,2025-02-12,,Active,0,,25.00,2
+948,Mohamed Dualeh,Female,63,Maroodi Jeex,Hargeisa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,948,2025-03-10,,Active,1,,135.00,0
+949,Halima Farah,Male,64,Mudug,Galkayo,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,949,2026-04-25,,Active,1,3.00,105.00,0
+950,Ali Osman,Male,62,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,950,2025-12-27,2026-06-20,Churned,1,3.00,20.00,1
+951,Ahmed Barre,Male,69,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,951,2025-01-10,2025-07-31,Churned,1,2.00,20.00,1
+952,Khadija Ismail,Male,50,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,952,2025-01-07,,Active,0,,90.00,1
+953,Abdi Osman,Female,47,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,953,2025-11-01,,Active,0,,30.00,0
+954,Ahmed Nur,Female,20,Banadir,Mogadishu,SomLink Plus Mobile,Postpaid,25.00,One Year,954,2026-02-08,,Active,1,,75.00,0
+955,Halima Ismail,Female,26,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,955,2025-10-20,2026-03-21,Churned,1,3.00,70.00,1
+956,Ali Ismail,Male,22,Lower Juba,Kismayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,956,2025-04-03,,Active,0,,135.00,0
+957,Ali Dualeh,Female,40,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,957,2025-04-01,,Active,1,5.00,70.00,1
+958,Sahra Dualeh,Female,18,Bay,Baidoa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,958,2026-03-30,,Active,0,,30.00,0
+959,Khadija Ismail,Male,43,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,959,2026-01-09,,Active,1,5.00,30.00,0
+960,Amina Dualeh,Male,38,Bari,Bosaso,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,960,2026-05-11,,Active,1,,120.00,1
+961,Ali Farah,Female,48,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,961,2025-01-10,,Active,1,3.00,135.00,0
+962,Halima Farah,Female,21,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,962,2025-07-20,2025-11-24,Churned,1,,20.00,1
+963,Sahra Farah,Female,30,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,963,2026-05-12,,Active,0,,30.00,0
+964,Ali Ismail,Female,45,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,964,2025-07-24,,Active,1,3.00,20.00,1
+965,Khadija Farah,Male,55,Banadir,Mogadishu,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,965,2026-01-21,,Active,0,,30.00,0
+966,Ali Nur,Male,36,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,966,2025-06-04,,Active,1,5.00,105.00,0
+967,Fatima Dualeh,Female,62,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,967,2026-03-17,,Active,0,,50.00,1
+968,Mohamed Nur,Male,43,Hiran,Beledweyne,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,968,2025-09-01,,Active,1,4.00,105.00,0
+969,Mohamed Nur,Male,64,Nugal,Garowe,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,969,2025-08-26,,Active,1,,180.00,0
+970,Sahra Dualeh,Male,66,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,970,2026-05-07,2026-10-01,Churned,1,1.00,90.00,1
+971,Abdi Nur,Female,44,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,971,2026-04-23,,Active,0,,30.00,0
+972,Sahra Ismail,Female,53,Hiran,Beledweyne,SomLink Plus Mobile,Postpaid,25.00,One Year,972,2025-01-16,,Active,0,,75.00,0
+973,Fatima Dualeh,Male,31,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,973,2026-04-04,,Active,0,,105.00,0
+974,Abdi Yusuf,Female,20,Nugal,Garowe,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,974,2026-03-14,,Active,1,4.00,105.00,0
+975,Hassan Nur,Male,24,Banadir,Mogadishu,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,975,2025-09-18,,Active,0,,105.00,0
+976,Ali Dualeh,Female,34,Bay,Baidoa,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,976,2026-08-12,,Active,0,,105.00,0
+977,Amina Gelle,Male,35,Bay,Baidoa,SomLink Plus Mobile,Postpaid,25.00,One Year,977,2025-01-07,,Active,0,,50.00,1
+978,Hassan Barre,Male,49,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,978,2024-12-28,,Active,0,,180.00,0
+979,Fatima Warsame,Male,46,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,979,2025-05-20,,Active,1,4.00,180.00,0
+980,Halima Barre,Male,46,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,980,2025-06-13,,Active,1,5.00,120.00,1
+981,Hassan Gelle,Male,47,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,981,2025-01-14,,Active,1,3.00,105.00,0
+982,Khadija Farah,Female,55,Hiran,Beledweyne,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,982,2026-04-06,,Active,0,,180.00,0
+983,Halima Yusuf,Female,54,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,983,2026-05-18,,Active,1,5.00,30.00,0
+984,Amina Farah,Male,19,Lower Juba,Kismayo,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,984,2025-03-10,,Active,1,5.00,30.00,0
+985,Ali Gelle,Male,39,Banadir,Mogadishu,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,985,2026-07-04,,Active,0,,180.00,0
+986,Khadija Nur,Male,31,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,986,2025-10-21,,Active,0,,20.00,1
+987,Ahmed Ibrahim,Female,23,Bari,Bosaso,SomLink Fiber Home 50Mbps,Fiber,35.00,One Year,987,2025-07-15,2026-06-07,Churned,1,1.00,70.00,1
+988,Khadija Warsame,Male,30,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,988,2026-10-07,,Active,0,,90.00,1
+989,Halima Barre,Female,30,Bay,Baidoa,SomLink Fiber Ultra 100Mbps,Fiber,60.00,Two Year,989,2025-09-20,,Active,1,,180.00,0
+990,Hassan Barre,Female,52,Bari,Bosaso,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,990,2025-06-04,,Active,1,3.00,30.00,0
+991,Abdi Warsame,Female,32,Lower Juba,Kismayo,SomLink Plus Mobile,Postpaid,25.00,One Year,991,2025-05-26,,Active,0,,75.00,0
+992,Amina Nur,Female,68,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,992,2025-08-24,,Active,1,,135.00,0
+993,Ali Gelle,Male,36,Nugal,Garowe,SomLink Plus Mobile,Postpaid,25.00,One Year,993,2026-10-01,,Active,0,,75.00,0
+994,Amina Nur,Female,51,Maroodi Jeex,Hargeisa,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,994,2026-05-03,,Active,1,4.00,10.00,2
+995,Amina Ibrahim,Female,33,Hiran,Beledweyne,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,995,2025-10-08,2026-07-01,Churned,1,2.00,10.00,2
+996,Halima Yusuf,Female,23,Banadir,Mogadishu,SomLink Unlimited Pro,Postpaid,45.00,Two Year,996,2026-05-20,,Active,0,,135.00,0
+997,Ali Warsame,Male,67,Mudug,Galkayo,SomLink Unlimited Pro,Postpaid,45.00,Two Year,997,2025-12-05,2026-10-17,Churned,1,2.00,90.00,1
+998,Amina Gelle,Male,40,Nugal,Garowe,SomLink Basic Prepaid,Prepaid,10.00,Month-to-Month,998,2025-02-25,,Active,1,3.00,30.00,0
+999,Fatima Gelle,Female,40,Bari,Bosaso,SomLink Plus Mobile,Postpaid,25.00,One Year,999,2026-01-17,,Active,1,,75.00,0
+1000,Abdi Farah,Female,67,Bay,Baidoa,SomLink Unlimited Pro,Postpaid,45.00,Two Year,1000,2025-01-11,,Active,1,3.00,135.00,0
